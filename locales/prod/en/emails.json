@@ -176,5 +176,9 @@
   "book_film_email.apology_subject": "A gift for {kid_name} while the book is on its way",
   "book_film_email.apology_intro": "{kid_name}’s book won’t reach you before Christmas, and we’re sorry. To make up for it, we’ve made a read-aloud video of the book for you, as a gift: every page, read aloud, ready to watch together on Christmas Day. The printed book follows as soon as it can.",
   "book_film_email.closing": "Enjoy watching it together!<br>The Imagitime Team",
-  "book_film_email.review_note": "{kid_name}’s read-aloud video is being made now and will be ready within 1 business day. We’ll email you as soon as it is."
+  "book_film_email.review_note": "{kid_name}’s read-aloud video is being made now and will be ready within 1 business day. We’ll email you as soon as it is.",
+  "book_film_email.print_hours": "{kid_name}’s book goes to print in about {hours} hours.",
+  "book_film_email.print_soon": "{kid_name}’s book goes to print soon.",
+  "book_film_email.check_pages": "Please check every page now. If you change anything, click \"Approve for Printing\" at the bottom of the page.",
+  "book_film_email.pictures_video": "If you change any pictures, we’ll update the video to match."
 }

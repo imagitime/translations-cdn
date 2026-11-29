@@ -176,5 +176,9 @@
   "book_film_email.apology_subject": "Un cadeau pour {kid_name} en attendant le livre",
   "book_film_email.apology_intro": "Le livre de {kid_name} n’arrivera pas avant Noël, et nous en sommes désolés. Pour nous faire pardonner, nous vous offrons la vidéo du livre lue à voix haute : chaque page, à regarder ensemble le jour de Noël. Le livre imprimé suivra dès que possible.",
   "book_film_email.closing": "Bon visionnage en famille !<br>L’équipe Imagitime",
-  "book_film_email.review_note": "La vidéo lue à voix haute de {kid_name} est en cours de création et sera prête sous 1 jour ouvré. Nous vous enverrons un e-mail dès qu’elle sera prête."
+  "book_film_email.review_note": "La vidéo lue à voix haute de {kid_name} est en cours de création et sera prête sous 1 jour ouvré. Nous vous enverrons un e-mail dès qu’elle sera prête.",
+  "book_film_email.print_hours": "Le livre de {kid_name} part à l’impression dans environ {hours} heures.",
+  "book_film_email.print_soon": "Le livre de {kid_name} part bientôt à l’impression.",
+  "book_film_email.check_pages": "Vérifiez chaque page dès maintenant. Si vous modifiez quelque chose, cliquez sur « Approuver pour impression » en bas de la page.",
+  "book_film_email.pictures_video": "Si vous changez des images, nous mettrons la vidéo à jour en conséquence."
 }

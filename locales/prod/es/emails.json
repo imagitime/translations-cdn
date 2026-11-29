@@ -176,5 +176,9 @@
   "book_film_email.apology_subject": "Un regalo para {kid_name} mientras llega el libro",
   "book_film_email.apology_intro": "El libro de {kid_name} no llegará antes de Navidad, y lo sentimos. Para compensarlo, te regalamos el vídeo del libro leído en voz alta: cada página, para verlo juntos en Navidad. El libro impreso llegará lo antes posible.",
   "book_film_email.closing": "¡Que lo disfrutes en familia!<br>El equipo de Imagitime",
-  "book_film_email.review_note": "El vídeo leído en voz alta de {kid_name} se está creando ahora y estará listo en 1 día laborable. Te enviaremos un correo en cuanto lo esté."
+  "book_film_email.review_note": "El vídeo leído en voz alta de {kid_name} se está creando ahora y estará listo en 1 día laborable. Te enviaremos un correo en cuanto lo esté.",
+  "book_film_email.print_hours": "El libro de {kid_name} se imprimirá dentro de unas {hours} horas.",
+  "book_film_email.print_soon": "El libro de {kid_name} se imprimirá muy pronto.",
+  "book_film_email.check_pages": "Revisa ahora cada página. Si cambias algo, haz clic en «Aprobar la impresión» en la parte inferior de la página.",
+  "book_film_email.pictures_video": "Si cambias alguna imagen, actualizaremos el vídeo para que coincida."
 }
