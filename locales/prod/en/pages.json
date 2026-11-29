@@ -265,6 +265,54 @@
         {"text": "\"She kept smiling and saying, 'This is so me!' It was the perfect gift.\"", "author": "Michael T"},
         {"text": "\"This book is incredible. The pictures were so realistic looking that Amy was left speechless.\"", "author": "Jake C"}
       ]
+    },
+    "bookFilm": {
+      "nameFix": {
+        "badRespelling": "Please use letters only (spaces, - ' and . are fine).",
+        "hear": "Hear it",
+        "hearAgain": "Hear it again",
+        "hint": "Write it in parts, with the loud part in capitals.",
+        "label": "Type {{name}}'s name the way it sounds",
+        "makeAgain": "Make the video again with this name",
+        "noSample": "We can't play a sample right now, but we've saved this spelling.",
+        "placeholder": "e.g. LEE-um",
+        "sampleLimit": "You've tried many spellings today. Please try again tomorrow."
+      },
+      "offer": {
+        "button": "Add the video – {{price}}",
+        "lineBusinessDay": "{{name}}'s own book pages, read aloud with {{name}}'s name. Ready within 1 business day.",
+        "lineWorkingDay": "{{name}}'s own book pages, read aloud with {{name}}'s name. Ready within 1 working day.",
+        "title": "Add {{name}}'s book as a read-aloud video",
+        "watchSample": "Watch a sample"
+      },
+      "onItsWay": {
+        "lineBusinessDay": "It's ready within 1 business day after we finish the book. We'll email you as soon as it's ready.",
+        "lineWorkingDay": "It's ready within 1 working day after we finish the book. We'll email you as soon as it's ready.",
+        "title": "{{name}}'s read-aloud video is on its way"
+      },
+      "playVideoLabel": "Play the video",
+      "priceLaunchFromJanuary": "{{price}} Christmas launch price · {{regular}} from January",
+      "priceLaunchOnly": "{{price}} Christmas launch price",
+      "ready": {
+        "afterPrint": "Your book is already printed: changes you make now update the video only.",
+        "changesLeft": "Changes left: {{count}}",
+        "download": "Download",
+        "nameQuestion": "Does {{name}}'s name sound right? Fix how it's said",
+        "picturesButton": "Changed some pictures? Update the video",
+        "preparing": "Preparing…",
+        "remaking": "We're making a new version. This one stays here until it's ready.",
+        "share": "Share",
+        "shareAgain": "Tap again to share",
+        "title": "{{name}}'s read-aloud video"
+      },
+      "remake": {
+        "badSelection": "Please make sure every page shows a picture, then try again.",
+        "unchanged": "Nothing has changed yet."
+      },
+      "sampleCaption": "Sample: {{child}}'s {{book}}",
+      "sampleCaptionNoTitle": "Sample: {{child}}'s read-aloud video",
+      "supportLine": "This video can't be changed any more. Write to {{email}} and we'll help.",
+      "tryAgain": "Something went wrong. Please try again."
     }
   },
   "ContactDetails": {
@@ -453,6 +501,24 @@
     "freeShipping":{
       "title": "Free Shipping Eligibility",
       "text": "After placing this order, if you order another book within 24 hours - shipping will automatically be free."
+    },
+    "bookFilm": {
+      "back": "Back",
+      "continueFree": "Continue",
+      "includedFree": "Included free with your book",
+      "no": "No thanks, continue",
+      "playLabel": "Play the sample read-aloud video",
+      "point1": "{{name}}'s own book pages, read aloud with {{name}}'s name",
+      "point2BusinessDay": "Ready within 1 business day after we finish the book",
+      "point2WorkingDay": "Ready within 1 working day after we finish the book",
+      "point3": "Watch on any phone or TV and share it with family",
+      "priceLaunchFromJanuary": "{{price}} Christmas launch price · {{regular}} from January",
+      "priceLaunchOnly": "{{price}} Christmas launch price",
+      "priceOneCheckout": "Paid together with your book: {{price}}",
+      "sampleCaption": "Sample: {{child}}'s {{book}}",
+      "sampleCaptionNoTitle": "Sample: {{child}}'s read-aloud video",
+      "title": "Add {{name}}'s book as a read-aloud video?",
+      "yes": "Yes, add it – {{price}}"
     }
   },
   "Dedication": {
