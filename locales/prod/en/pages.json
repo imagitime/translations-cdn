@@ -275,8 +275,10 @@
         "label": "Type {{name}}'s name the way it sounds",
         "makeAgain": "Make the video again with this name",
         "noSample": "We can't play a sample right now, but we've saved this spelling.",
+        "oneWordPerNameWord": "Please use one word for each word of the name, joining its sounds with hyphens (e.g. On-ree, not On ree).",
         "placeholder": "e.g. LEE-um",
-        "sampleLimit": "You've tried many spellings today. Please try again tomorrow."
+        "sampleLimit": "You've tried many spellings today. Please try again tomorrow.",
+        "twoWordName": "For now, please contact us at {{email}} to change how a two-word name is said."
       },
       "offer": {
         "button": "Add the video – {{price}}",
