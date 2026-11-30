@@ -288,8 +288,7 @@
         "buttonLaunch": "Buy the video – {{regular}} {{price}}",
         "lineBusinessDay": "{{name}}'s own book pages, read aloud with {{name}}'s name. Ready within 1 business day after you order.",
         "lineWorkingDay": "{{name}}'s own book pages, read aloud with {{name}}'s name. Ready within 1 working day after you order.",
-        "title": "Get a read-aloud video of {{name}}'s book?",
-        "watchSample": "Watch a sample"
+        "title": "Get a read-aloud video of {{name}}'s book?"
       },
       "onItsWay": {
         "lineBusinessDay": "You'll see it here within 1 business day of your order. We'll also email you once it's ready.",
