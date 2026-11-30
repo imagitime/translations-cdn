@@ -282,8 +282,8 @@
       },
       "offer": {
         "button": "Add the video – {{price}}",
-        "lineBusinessDay": "{{name}}'s own book pages, read aloud with {{name}}'s name. Ready within 1 business day.",
-        "lineWorkingDay": "{{name}}'s own book pages, read aloud with {{name}}'s name. Ready within 1 working day.",
+        "lineBusinessDay": "{{name}}'s own book pages, read aloud with {{name}}'s name. Ready within 1 business day after you order.",
+        "lineWorkingDay": "{{name}}'s own book pages, read aloud with {{name}}'s name. Ready within 1 working day after you order.",
         "title": "Add {{name}}'s book as a read-aloud video",
         "watchSample": "Watch a sample"
       },
