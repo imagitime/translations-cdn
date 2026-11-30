@@ -293,6 +293,14 @@
         "lineWorkingDay": "It'll be ready within 1 working day of your order. We'll email you as soon as it's ready.",
         "title": "We're making {{name}}'s read-aloud video"
       },
+      "pictures": {
+        "changedOnePage": "You changed the picture on 1 page. Update the video?",
+        "changedPages": "You changed pictures on {{count}} pages. Update the video?",
+        "changedSome": "You changed some pictures. Update the video?",
+        "confirm": "We'll make a new version with your new pictures. Your current video stays until the new one is ready.",
+        "no": "Not now",
+        "yes": "Update the video"
+      },
       "playVideoLabel": "Play the video",
       "priceLaunchFromJanuary": "{{price}} Christmas launch price · {{regular}} from January",
       "priceLaunchOnly": "{{price}} Christmas launch price",
