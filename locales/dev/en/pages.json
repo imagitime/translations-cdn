@@ -288,8 +288,8 @@
         "watchSample": "Watch a sample"
       },
       "onItsWay": {
-        "lineBusinessDay": "It's ready within 1 business day after we finish the book. We'll email you as soon as it's ready.",
-        "lineWorkingDay": "It's ready within 1 working day after we finish the book. We'll email you as soon as it's ready.",
+        "lineBusinessDay": "It's ready within 1 business day after you order. We'll email you as soon as it's ready.",
+        "lineWorkingDay": "It's ready within 1 working day after you order. We'll email you as soon as it's ready.",
         "title": "{{name}}'s read-aloud video is on its way"
       },
       "playVideoLabel": "Play the video",
