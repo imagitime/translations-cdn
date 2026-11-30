@@ -294,29 +294,22 @@
         "lineWorkingDay": "You'll see it here within 1 working day of your order. We'll also email you once it's ready.",
         "title": "We're making {{name}}'s read-aloud video"
       },
-      "pictures": {
-        "changedOnePage": "You changed the picture on 1 page. Update the video?",
-        "changedPages": "You changed pictures on {{count}} pages. Update the video?",
-        "changedSome": "You changed some pictures. Update the video?",
-        "confirm": "We'll make a new version with your new pictures. Your current video stays until the new one is ready.",
-        "no": "Not now",
-        "yes": "Update the video"
-      },
       "playVideoLabel": "Play the video",
       "ready": {
         "afterPrint": "Your book is already printed: changes you make now update the video only.",
         "changesLeft": "Changes left: {{count}}",
         "download": "Download",
         "nameQuestion": "Does {{name}}'s name sound right? Fix how it's said",
-        "picturesButton": "Changed pictures in the book? Update the video to match.",
         "preparing": "Preparing…",
         "remaking": "We're making a new version. This one stays here until it's ready.",
+        "remakingPrint": "We're updating your video to match your printed book.",
+        "picturesHow": "Want to change a picture? Swipe to the option you like on each page below, then tap Approve For Printing. Your printed book and this video will both use your choices.",
+        "updateAtPrint": "Your updated video will be ready when your book goes to print. We'll email you.",
         "share": "Share",
         "shareAgain": "Tap again to share",
         "title": "{{name}}'s read-aloud video"
       },
       "remake": {
-        "badSelection": "Please make sure every page shows a picture, then try again.",
         "unchanged": "Nothing has changed yet."
       },
       "sampleCaption": "Example from our {{book}} book, read aloud",
