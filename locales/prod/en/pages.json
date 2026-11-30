@@ -289,9 +289,9 @@
         "watchSample": "Watch a sample"
       },
       "onItsWay": {
-        "lineBusinessDay": "It's ready within 1 business day after you order. We'll email you as soon as it's ready.",
-        "lineWorkingDay": "It's ready within 1 working day after you order. We'll email you as soon as it's ready.",
-        "title": "{{name}}'s read-aloud video is on its way"
+        "lineBusinessDay": "It'll be ready within 1 business day of your order. We'll email you as soon as it's ready.",
+        "lineWorkingDay": "It'll be ready within 1 working day of your order. We'll email you as soon as it's ready.",
+        "title": "We're making {{name}}'s read-aloud video"
       },
       "playVideoLabel": "Play the video",
       "priceLaunchFromJanuary": "{{price}} Christmas launch price · {{regular}} from January",
