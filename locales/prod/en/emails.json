@@ -23,6 +23,7 @@
   "admin_review_completed_email.intro_with_video": "Thank you for creating {kid_name}'s book on Imagitime. {kid_name}'s read-aloud video is ready, and below is the digital version of the book for your reference.",
   "admin_review_completed_email.video_button_text": "Watch the read-aloud video",
   "admin_review_completed_email.printing_info_video": "Any changes are used in both the printed book and the read-aloud video.",
+  "admin_review_completed_email.preheader_with_video": "Watch {kid_name}'s read-aloud video, and check the book before it goes to print.",
   "shipped_email.subject": "{kid_name}'s book has been shipped (Order #{order_number})",
   "shipped_email.title": "{kid_name}'s book has been shipped",
   "shipped_email.greeting": "Dear {requester_name},",

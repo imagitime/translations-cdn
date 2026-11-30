@@ -23,6 +23,7 @@
   "admin_review_completed_email.intro_with_video": "Gracias por crear el libro de {kid_name} con Imagitime. El vídeo leído en voz alta de {kid_name} está listo y, a continuación, tienes la versión digital del libro como referencia.",
   "admin_review_completed_email.video_button_text": "Ver el vídeo leído en voz alta",
   "admin_review_completed_email.printing_info_video": "Todos los cambios se usan tanto en el libro impreso como en el vídeo leído en voz alta.",
+  "admin_review_completed_email.preheader_with_video": "Mira el vídeo leído en voz alta de {kid_name} y revisa el libro antes de que se imprima.",
   "shipped_email.subject": "El libro de {kid_name} se ha enviado (pedido #{order_number})",
   "shipped_email.title": "El libro de {kid_name} se ha enviado",
   "shipped_email.greeting": "Hola {requester_name},",

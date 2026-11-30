@@ -23,6 +23,7 @@
   "admin_review_completed_email.intro_with_video": "vielen Dank, dass Sie das Buch von {kid_name} mit Imagitime erstellt haben. Das Vorlesevideo von {kid_name} ist fertig, und unten finden Sie die digitale Version des Buches zur Ansicht.",
   "admin_review_completed_email.video_button_text": "Vorlesevideo ansehen",
   "admin_review_completed_email.printing_info_video": "Alle Änderungen gelten sowohl für das gedruckte Buch als auch für das Vorlesevideo.",
+  "admin_review_completed_email.preheader_with_video": "Sehen Sie sich das Vorlesevideo von {kid_name} an, und prüfen Sie das Buch, bevor es in den Druck geht.",
   "shipped_email.subject": "Das Buch von {kid_name} wurde versandt (Bestellung #{order_number})",
   "shipped_email.title": "Das Buch von {kid_name} wurde versandt.",
   "shipped_email.greeting": "Hallo {requester_name},",

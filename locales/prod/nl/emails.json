@@ -23,6 +23,7 @@
   "admin_review_completed_email.intro_with_video": "Bedankt voor het maken van het boek van {kid_name} bij Imagitime. De voorleesvideo van {kid_name} is klaar, en hieronder vind je de digitale versie van het boek ter referentie.",
   "admin_review_completed_email.video_button_text": "Voorleesvideo bekijken",
   "admin_review_completed_email.printing_info_video": "Alle wijzigingen worden gebruikt voor zowel het gedrukte boek als de voorleesvideo.",
+  "admin_review_completed_email.preheader_with_video": "Bekijk de voorleesvideo van {kid_name} en controleer het boek voordat het naar de drukker gaat.",
   "shipped_email.subject": "Het boek van {kid_name} is verzonden (Bestelling #{order_number})",
   "shipped_email.title": "Het boek van {kid_name} is verzonden",
   "shipped_email.greeting": "Beste {requester_name},",
