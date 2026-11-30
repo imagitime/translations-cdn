@@ -179,6 +179,6 @@
   "book_film_email.review_note": "{kid_name}’s read-aloud video is being made now and will be ready within 1 business day. We’ll email you as soon as it is.",
   "book_film_email.print_hours": "{kid_name}’s book goes to print in about {hours} hours.",
   "book_film_email.print_soon": "{kid_name}’s book goes to print soon.",
-  "book_film_email.check_pages": "Please check every page now. If you change anything, click \"Approve for Printing\" at the bottom of the page.",
+  "book_film_email.check_pages": "Please check every page now. If you change anything, click \"Approve For Printing\" at the bottom of the page.",
   "book_film_email.pictures_video": "If you change any pictures, we’ll update the video to match."
 }
