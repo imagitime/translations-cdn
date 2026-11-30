@@ -180,5 +180,6 @@
   "book_film_email.print_hours": "Il libro di {kid_name} andrà in stampa tra circa {hours} ore.",
   "book_film_email.print_soon": "Il libro di {kid_name} andrà in stampa a breve.",
   "book_film_email.check_pages": "Controlla ora ogni pagina. Se cambi qualcosa, clicca su \"Approva per la stampa\" in fondo alla pagina.",
-  "book_film_email.pictures_video": "Se cambi qualche immagine, aggiorneremo il video di conseguenza."
+  "book_film_email.pictures_video": "Se cambi qualche immagine, aggiorneremo il video di conseguenza.",
+  "book_film_email.christmas_line": "Qualunque sia il giorno in cui arriva il libro, il video è pronto da guardare insieme il giorno di Natale."
 }
