@@ -167,6 +167,7 @@
     },
     "morePhotosQuestion": "Want to improve the preview?",
     "differentPhotoQuestion": "Want to try a different photo?",
+    "orderPhotoQuestion": "Want to change a photo in {{name}}'s book?",
     "editPagesQuestion": "Want to edit page selection or add photos?",
     "buttons": {
       "editPageSelection": "Edit Page Selection",
@@ -300,7 +301,7 @@
         "changesLeft": "Changes left: {{count}}",
         "download": "Download",
         "nameQuestion": "Does {{name}}'s name sound right? Fix how it's said",
-        "picturesButton": "Changed some pictures? Update the video",
+        "picturesButton": "Changed pictures in the book? Update the video to match.",
         "preparing": "Preparing…",
         "remaking": "We're making a new version. This one stays here until it's ready.",
         "share": "Share",
