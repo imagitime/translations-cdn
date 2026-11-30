@@ -181,5 +181,6 @@
   "book_film_email.print_soon": "{kid_name}’s book goes to print soon.",
   "book_film_email.check_pages": "Please check every page now. If you change anything, click \"Approve For Printing\" at the bottom of the page.",
   "book_film_email.pictures_video": "If you change any pictures, we’ll update the video to match.",
-  "book_film_email.christmas_line": "Whenever the book arrives, the video is ready to watch together on Christmas Day."
+  "book_film_email.christmas_line": "Whenever the book arrives, the video is ready to watch together on Christmas Day.",
+  "book_film_email.apology_pdf": "We’re also giving you the digital PDF of {kid_name}’s book, to read together until the printed book arrives. Download it with the button below and keep a copy on your device."
 }

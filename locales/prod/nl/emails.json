@@ -181,5 +181,6 @@
   "book_film_email.print_soon": "Het boek van {kid_name} gaat binnenkort naar de drukker.",
   "book_film_email.check_pages": "Controleer nu elke pagina. Als je iets wijzigt, klik dan onderaan de pagina op \"Goedkeuren voor het drukken\".",
   "book_film_email.pictures_video": "Als je afbeeldingen wijzigt, passen we de video daarop aan.",
-  "book_film_email.christmas_line": "Wanneer het boek ook aankomt, de video staat klaar om samen te kijken op eerste kerstdag."
+  "book_film_email.christmas_line": "Wanneer het boek ook aankomt, de video staat klaar om samen te kijken op eerste kerstdag.",
+  "book_film_email.apology_pdf": "We geven je ook de digitale pdf van het boek van {kid_name}, om samen te lezen tot het gedrukte boek er is. Download hem met de knop hieronder en bewaar een kopie op je apparaat."
 }
