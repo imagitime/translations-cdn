@@ -571,7 +571,8 @@
         "bannerVideoBusinessDay": "On the next step you can add its read-aloud video. It's ready within 1 business day, in time for Christmas Day.",
         "bannerLead": "🎄 Ordering for Christmas?",
         "title": "Add a read-aloud video of {{name}}'s book for Christmas Day?"
-      }
+      },
+      "sheetSubheading": "Add any, or skip"
     }
   },
   "Dedication": {

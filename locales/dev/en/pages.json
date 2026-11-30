@@ -571,7 +571,8 @@
         "bannerLead": "🎄 Ordering for Christmas?",
         "title": "Add a read-aloud video of {{name}}'s book for Christmas Day?"
       },
-      "yesLaunch": "Yes, add it – {{regular}} {{price}}"
+      "yesLaunch": "Yes, add it – {{regular}} {{price}}",
+      "sheetSubheading": "Add any, or skip"
     }
   },
   "Dedication": {
