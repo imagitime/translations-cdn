@@ -182,5 +182,6 @@
   "book_film_email.check_pages": "Bitte prüfen Sie jetzt jede Seite. Wenn Sie etwas ändern, klicken Sie am Ende der Seite auf „Zum Drucken freigeben“.",
   "book_film_email.pictures_video": "Wenn Sie Bilder ändern, passen wir das Video daran an.",
   "book_film_email.christmas_line": "Ganz gleich, wann das Buch ankommt: Das Video ist bereit, um es an Weihnachten gemeinsam anzuschauen.",
-  "book_film_email.apology_pdf": "Außerdem schenken wir Ihnen das digitale PDF des Buches von {kid_name}, damit Sie es gemeinsam lesen können, bis das gedruckte Buch ankommt. Laden Sie es über die Schaltfläche unten herunter und speichern Sie eine Kopie auf Ihrem Gerät."
+  "book_film_email.apology_pdf": "Außerdem schenken wir Ihnen das digitale PDF des Buches von {kid_name}, damit Sie es gemeinsam lesen können, bis das gedruckte Buch ankommt. Laden Sie es über die Schaltfläche unten herunter und speichern Sie eine Kopie auf Ihrem Gerät.",
+  "book_film_email.on_its_way_line": "Auf der Seite Ihres Buches können Sie außerdem eine Seite „Das Buch von {kid_name} ist unterwegs“ ausdrucken, für unter den Weihnachtsbaum."
 }

@@ -182,5 +182,6 @@
   "book_film_email.check_pages": "Vérifiez chaque page dès maintenant. Si vous modifiez quelque chose, cliquez sur « Approuver pour impression » en bas de la page.",
   "book_film_email.pictures_video": "Si vous changez des images, nous mettrons la vidéo à jour en conséquence.",
   "book_film_email.christmas_line": "Quel que soit le moment où le livre arrive, la vidéo est prête à être regardée ensemble le jour de Noël.",
-  "book_film_email.apology_pdf": "Nous vous offrons aussi le PDF numérique du livre de {kid_name}, à lire ensemble en attendant le livre imprimé. Téléchargez-le avec le bouton ci-dessous et gardez-en une copie sur votre appareil."
+  "book_film_email.apology_pdf": "Nous vous offrons aussi le PDF numérique du livre de {kid_name}, à lire ensemble en attendant le livre imprimé. Téléchargez-le avec le bouton ci-dessous et gardez-en une copie sur votre appareil.",
+  "book_film_email.on_its_way_line": "Vous pouvez aussi imprimer, depuis la page de votre livre, une page « Le livre de {kid_name} est en route », à glisser sous le sapin."
 }
