@@ -282,16 +282,16 @@
         "twoWordName": "For now, please contact us at {{email}} to change how a two-word name is said."
       },
       "offer": {
-        "button": "Add the video – {{price}}",
-        "buttonLaunch": "Add the video – {{regular}} {{price}}",
+        "button": "Buy the video – {{price}}",
+        "buttonLaunch": "Buy the video – {{regular}} {{price}}",
         "lineBusinessDay": "{{name}}'s own book pages, read aloud with {{name}}'s name. Ready within 1 business day after you order.",
         "lineWorkingDay": "{{name}}'s own book pages, read aloud with {{name}}'s name. Ready within 1 working day after you order.",
-        "title": "Add {{name}}'s book as a read-aloud video",
+        "title": "Get a read-aloud video of {{name}}'s book?",
         "watchSample": "Watch a sample"
       },
       "onItsWay": {
-        "lineBusinessDay": "It'll be ready within 1 business day of your order. We'll email you as soon as it's ready.",
-        "lineWorkingDay": "It'll be ready within 1 working day of your order. We'll email you as soon as it's ready.",
+        "lineBusinessDay": "You'll see it here within 1 business day of your order. We'll also email you once it's ready.",
+        "lineWorkingDay": "You'll see it here within 1 working day of your order. We'll also email you once it's ready.",
         "title": "We're making {{name}}'s read-aloud video"
       },
       "pictures": {
@@ -532,7 +532,7 @@
       "sampleCaption": "Example from our {{book}} book, read aloud",
       "sampleCaptionNoTitle": "Example of a read-aloud video",
       "sampleCaptionOwnBook": "Example of this book, read aloud",
-      "title": "Add {{name}}'s book as a read-aloud video?",
+      "title": "Add a read-aloud video of {{name}}'s book?",
       "yes": "Yes, add it – {{price}}",
       "yesLaunch": "Yes, add it – {{regular}} {{price}}"
     }
