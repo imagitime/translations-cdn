@@ -270,7 +270,6 @@
     "bookFilm": {
       "nameFix": {
         "asPrinted": "as printed",
-        "flaggedNote": "We may not have said {{name}} right.",
         "keepWords": "Please keep {{n}} words, one for each part of the name.",
         "loading": "Making a few ways to say it…",
         "pickHint": "Tap ▶ to hear each one, then pick the one that sounds right.",
@@ -293,8 +292,8 @@
       "offer": {
         "button": "Buy the video – {{price}}",
         "buttonLaunch": "Buy the video – {{regular}} {{price}}",
-        "lineBusinessDay": "{{name}}'s own book pages, read aloud with {{name}}'s name. Ready within 1 business day after you order.",
-        "lineWorkingDay": "{{name}}'s own book pages, read aloud with {{name}}'s name. Ready within 1 working day after you order.",
+        "lineBusinessDay": "Every page of {{name}}'s book, read aloud with {{name}}'s name. Ready within 1 business day after you order.",
+        "lineWorkingDay": "Every page of {{name}}'s book, read aloud with {{name}}'s name. Ready within 1 working day after you order.",
         "title": "Get a read-aloud video of {{name}}'s book?"
       },
       "onItsWay": {
@@ -304,17 +303,20 @@
       },
       "playVideoLabel": "Play the video",
       "ready": {
-        "afterPrint": "Your book is already printed: changes you make now update the video only.",
         "download": "Download",
-        "nameQuestion": "{{name}}'s name not quite right? Fix how it's said",
+        "nameQuestion": "{{name}}'s name not quite right? {{action}}",
         "preparing": "Preparing…",
         "remaking": "We're making a new version. This one stays here until it's ready.",
         "remakingPrint": "We're updating your video to match your printed book.",
-        "picturesHow": "Want to change a picture? Swipe to the option you like on each page below, then tap Approve For Printing. Your printed book and this video will both use your choices.",
+        "picturesHow": "Want to change a picture? Swipe to the option you like on each page below, then tap {{approve}}. Your printed book and this video will both use your choices.",
         "updateAtPrint": "Your updated video will be ready when your book goes to print. We'll email you.",
         "share": "Share",
         "shareAgain": "Tap again to share",
-        "title": "{{name}}'s read-aloud video"
+        "title": "{{name}}'s read-aloud video",
+        "picturesHowChange": "Want to change a picture? Tap {{change}} on any page below to see other options, then tap {{approve}}. Your printed book and this video will both use your choices.",
+        "photoLine": "Want to try a different photo of {{name}}? {{action}}",
+        "photoAction": "Upload another photo",
+        "nameAction": "Fix how it's said"
       },
       "remake": {
         "unchanged": "Nothing has changed yet."
@@ -325,12 +327,29 @@
       "soundFix": {
         "cancel": "Cancel",
         "confirm": "We'll record the whole video again, fresh. You can do this once.",
-        "link": "Something sounds off? Make it again",
+        "link": "Something sounds off? {{action}}",
         "used": "You've already asked us to make it again. If something still sounds off, please write to {{email}}.",
-        "yes": "Make it again"
+        "yes": "Make it again",
+        "action": "Make it again"
       },
       "supportLine": "This video can't be changed any more. Write to {{email}} and we'll help.",
-      "tryAgain": "Something went wrong. Please try again."
+      "tryAgain": "Something went wrong. Please try again.",
+      "christmas": {
+        "subAOrderedWorkingDay": "Most books ordered on {{date}} still arrive by Christmas. The video is ready within 1 working day, so you can start enjoying it right away.",
+        "subAOrderedBusinessDay": "Most books ordered on {{date}} still arrive by Christmas. The video is ready within 1 business day, so you can start enjoying it right away.",
+        "subBWorkingDay": "Your printed book may arrive after Christmas; the video is ready within 1 working day.",
+        "subBBusinessDay": "Your printed book may arrive after Christmas; the video is ready within 1 business day.",
+        "subCWorkingDay": "Your printed book will most likely arrive after Christmas; the video is ready within 1 working day.",
+        "subCBusinessDay": "Your printed book will most likely arrive after Christmas; the video is ready within 1 business day.",
+        "subDWorkingDay": "Your printed book arrives after Christmas; the video is ready within 1 working day, in time for Christmas Day.",
+        "subDBusinessDay": "Your printed book arrives after Christmas; the video is ready within 1 business day, in time for Christmas Day.",
+        "offerTitle": "Get a read-aloud video of {{name}}'s book for Christmas Day?"
+      },
+      "print": {
+        "button": "Print {{name}}'s 'on its way' page",
+        "hint": "to put under the tree",
+        "title": "{{name}}'s book is on its way"
+      }
     }
   },
   "ContactDetails": {
@@ -526,7 +545,7 @@
       "includedFree": "Included free with your book",
       "no": "No thanks, continue",
       "playLabel": "Play the sample read-aloud video",
-      "point1": "{{name}}'s own book pages, read aloud with {{name}}'s name",
+      "point1": "Every page of {{name}}'s book, read aloud with {{name}}'s name",
       "point2BusinessDay": "Ready within 1 business day after you order",
       "point2WorkingDay": "Ready within 1 working day after you order",
       "sampleCaption": "Example from our {{book}} book, read aloud",
@@ -534,7 +553,25 @@
       "sampleCaptionOwnBook": "Example of this book, read aloud",
       "title": "Add a read-aloud video of {{name}}'s book?",
       "yes": "Yes, add it – {{price}}",
-      "yesLaunch": "Yes, add it – {{regular}} {{price}}"
+      "yesLaunch": "Yes, add it – {{regular}} {{price}}",
+      "christmas": {
+        "subAWorkingDay": "Most books ordered today still arrive by Christmas. The video is ready within 1 working day, so you can start enjoying it right away.",
+        "subABusinessDay": "Most books ordered today still arrive by Christmas. The video is ready within 1 business day, so you can start enjoying it right away.",
+        "subBWorkingDay": "Your printed book may arrive after Christmas; the video is ready within 1 working day.",
+        "subBBusinessDay": "Your printed book may arrive after Christmas; the video is ready within 1 business day.",
+        "subCWorkingDay": "Your printed book will most likely arrive after Christmas; the video is ready within 1 working day.",
+        "subCBusinessDay": "Your printed book will most likely arrive after Christmas; the video is ready within 1 business day.",
+        "subDWorkingDay": "Your printed book arrives after Christmas; the video is ready within 1 working day, in time for Christmas Day.",
+        "subDBusinessDay": "Your printed book arrives after Christmas; the video is ready within 1 business day, in time for Christmas Day.",
+        "bannerA": "Most books ordered today still arrive by Christmas.",
+        "bannerB": "Books ordered today may arrive after Christmas.",
+        "bannerC": "Books ordered today will most likely arrive after Christmas.",
+        "bannerD": "Books ordered today arrive after Christmas.",
+        "bannerVideoWorkingDay": "On the next step you can add its read-aloud video. It's ready within 1 working day, in time for Christmas Day.",
+        "bannerVideoBusinessDay": "On the next step you can add its read-aloud video. It's ready within 1 business day, in time for Christmas Day.",
+        "bannerLead": "🎄 Ordering for Christmas?",
+        "title": "Add a read-aloud video of {{name}}'s book for Christmas Day?"
+      }
     }
   },
   "Dedication": {
