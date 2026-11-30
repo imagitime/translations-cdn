@@ -315,6 +315,13 @@
       "sampleCaption": "Example from our {{book}} book, read aloud",
       "sampleCaptionNoTitle": "Example of a read-aloud video",
       "sampleCaptionOwnBook": "Example of this book, read aloud",
+      "soundFix": {
+        "cancel": "Cancel",
+        "confirm": "We'll record the whole video again, fresh. You can do this once.",
+        "link": "Something sounds off? Make it again",
+        "used": "You've already asked us to make it again. If something still sounds off, please contact us.",
+        "yes": "Make it again"
+      },
       "supportLine": "This video can't be changed any more. Write to {{email}} and we'll help.",
       "tryAgain": "Something went wrong. Please try again."
     }
