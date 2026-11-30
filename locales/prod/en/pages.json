@@ -283,6 +283,7 @@
       },
       "offer": {
         "button": "Add the video – {{price}}",
+        "buttonLaunch": "Add the video – {{regular}} {{price}}",
         "lineBusinessDay": "{{name}}'s own book pages, read aloud with {{name}}'s name. Ready within 1 business day after you order.",
         "lineWorkingDay": "{{name}}'s own book pages, read aloud with {{name}}'s name. Ready within 1 working day after you order.",
         "title": "Add {{name}}'s book as a read-aloud video",
@@ -302,8 +303,6 @@
         "yes": "Update the video"
       },
       "playVideoLabel": "Play the video",
-      "priceLaunchFromJanuary": "{{price}} Christmas launch price · {{regular}} from January",
-      "priceLaunchOnly": "{{price}} Christmas launch price",
       "ready": {
         "afterPrint": "Your book is already printed: changes you make now update the video only.",
         "changesLeft": "Changes left: {{count}}",
@@ -530,14 +529,12 @@
       "point1": "{{name}}'s own book pages, read aloud with {{name}}'s name",
       "point2BusinessDay": "Ready within 1 business day after you order",
       "point2WorkingDay": "Ready within 1 working day after you order",
-      "priceLaunchFromJanuary": "{{price}} Christmas launch price · {{regular}} from January",
-      "priceLaunchOnly": "{{price}} Christmas launch price",
-      "priceOneCheckout": "Paid together with your book: {{price}}",
       "sampleCaption": "Example from our {{book}} book, read aloud",
       "sampleCaptionNoTitle": "Example of a read-aloud video",
       "sampleCaptionOwnBook": "Example of this book, read aloud",
       "title": "Add {{name}}'s book as a read-aloud video?",
-      "yes": "Yes, add it – {{price}}"
+      "yes": "Yes, add it – {{price}}",
+      "yesLaunch": "Yes, add it – {{regular}} {{price}}"
     }
   },
   "Dedication": {
