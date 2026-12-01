@@ -176,6 +176,7 @@
   "book_film_email.ready_intro": "De voorleesvideo van het boek van {kid_name} is klaar: elke bladzijde van het boek, voorgelezen, om samen te bekijken.",
   "book_film_email.updated_intro": "We hebben de voorleesvideo van {kid_name} opnieuw gemaakt met je wijzigingen. De nieuwe video is klaar.",
   "book_film_email.sound_fix_intro": "We hebben de voorleesvideo van {kid_name} helemaal opnieuw opgenomen. De nieuwe video is klaar.",
+  "book_film_email.admin_intro": "We hebben de voorleesvideo van {kid_name} bijgewerkt. De nieuwe video is klaar.",
   "book_film_email.button": "Bekijk de video",
   "book_film_email.where": "Je vindt hem op de pagina van je boek, waar je hem zo vaak als je wilt kunt bekijken en downloaden.",
   "book_film_email.apology_subject": "Een cadeau voor {kid_name} terwijl het boek onderweg is",

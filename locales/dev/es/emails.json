@@ -176,6 +176,7 @@
   "book_film_email.ready_intro": "El vídeo del libro de {kid_name}, leído en voz alta, está listo: cada página del libro, para verlo juntos.",
   "book_film_email.updated_intro": "Hemos vuelto a hacer el vídeo de {kid_name} con tus cambios. El nuevo vídeo ya está listo.",
   "book_film_email.sound_fix_intro": "Hemos vuelto a grabar el vídeo de {kid_name} desde cero. El nuevo vídeo ya está listo.",
+  "book_film_email.admin_intro": "Hemos actualizado el vídeo de {kid_name}. El nuevo vídeo ya está listo.",
   "book_film_email.button": "Ver el vídeo",
   "book_film_email.where": "Está en la página de tu libro, donde puedes verlo y descargarlo todas las veces que quieras.",
   "book_film_email.apology_subject": "Un regalo para {kid_name} mientras llega el libro",
