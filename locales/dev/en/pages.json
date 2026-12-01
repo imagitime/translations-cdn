@@ -343,7 +343,6 @@
         "title": "{{name}}'s book is on its way"
       },
       "soundFix": {
-        "used": "You've already asked us to make it again. If something still sounds off, please write to {{email}}.",
         "link": "Something sounds off? {{action}}",
         "action": "Make it again",
         "confirm": "We'll record the whole video again, fresh. You can do this once.",
