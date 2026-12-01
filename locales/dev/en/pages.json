@@ -348,7 +348,8 @@
         "action": "Make it again",
         "confirm": "We'll record the whole video again, fresh. You can do this once.",
         "yes": "Make it again",
-        "cancel": "Cancel"
+        "cancel": "Cancel",
+        "failedRetry": "We couldn't make it again just now. Your video is still here, and you can try once more."
       }
     }
   },

@@ -330,7 +330,8 @@
         "link": "Something sounds off? {{action}}",
         "used": "You've already asked us to make it again. If something still sounds off, please write to {{email}}.",
         "yes": "Make it again",
-        "action": "Make it again"
+        "action": "Make it again",
+        "failedRetry": "We couldn't make it again just now. Your video is still here, and you can try once more."
       },
       "supportLine": "This video can't be changed any more. Write to {{email}} and we'll help.",
       "tryAgain": "Something went wrong. Please try again.",
