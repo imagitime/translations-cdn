@@ -183,6 +183,7 @@
   "book_film_email.apology_intro": "Le livre de {kid_name} n’arrivera pas avant Noël, et nous en sommes désolés. Pour nous faire pardonner, nous vous offrons la vidéo du livre lue à voix haute : chaque page, à regarder ensemble le jour de Noël. Le livre imprimé suivra dès que possible.",
   "book_film_email.closing": "Bon visionnage en famille !<br>L’équipe Imagitime",
   "book_film_email.review_note": "La vidéo lue à voix haute de {kid_name} est en cours de création et sera prête sous 1 jour ouvré. Nous vous enverrons un e-mail dès qu’elle sera prête.",
+  "book_film_email.review_note_working_day": "La vidéo lue à voix haute de {kid_name} est en cours de création et sera prête sous 1 jour ouvré. Nous vous enverrons un e-mail dès qu’elle sera prête.",
   "book_film_email.print_soon": "Le livre de {kid_name} sera bientôt envoyé à l’impression.",
   "book_film_email.check_pages": "Vérifiez chaque page. Si vous apportez des modifications, cliquez sur « Approuver pour impression » en bas de la page ; toutes les modifications s’appliquent à la fois au livre imprimé et à la vidéo lue à voix haute.",
   "book_film_email.apology_pdf": "Nous vous offrons aussi le PDF numérique du livre de {kid_name}, à lire ensemble en attendant le livre imprimé. Téléchargez-le avec le bouton ci-dessous et gardez-en une copie sur votre appareil.",

@@ -183,6 +183,7 @@
   "book_film_email.apology_intro": "das Buch von {kid_name} kommt leider nicht mehr vor Weihnachten bei Ihnen an. Das tut uns leid. Als kleine Entschädigung schenken wir Ihnen das Vorlesevideo zum Buch: jede Seite, vorgelesen, zum gemeinsamen Anschauen an Weihnachten. Das gedruckte Buch folgt so bald wie möglich.",
   "book_film_email.closing": "Viel Freude beim gemeinsamen Anschauen!<br>Ihr Imagitime-Team",
   "book_film_email.review_note": "Das Vorlesevideo von {kid_name} wird gerade erstellt und ist innerhalb von 1 Werktag fertig. Wir schicken Ihnen eine E-Mail, sobald es fertig ist.",
+  "book_film_email.review_note_working_day": "Das Vorlesevideo von {kid_name} wird gerade erstellt und ist innerhalb von 1 Werktag fertig. Wir schicken Ihnen eine E-Mail, sobald es fertig ist.",
   "book_film_email.print_soon": "Das Buch von {kid_name} wird in Kürze zum Druck freigegeben.",
   "book_film_email.check_pages": "Bitte prüfen Sie jede Seite. Falls Sie Änderungen vornehmen, klicken Sie am Ende der Seite auf „Zum Drucken freigeben“; alle Änderungen gelten sowohl für das gedruckte Buch als auch für das Vorlesevideo.",
   "book_film_email.apology_pdf": "Außerdem schenken wir Ihnen das digitale PDF des Buches von {kid_name}, damit Sie es gemeinsam lesen können, bis das gedruckte Buch ankommt. Laden Sie es über die Schaltfläche unten herunter und speichern Sie eine Kopie auf Ihrem Gerät.",

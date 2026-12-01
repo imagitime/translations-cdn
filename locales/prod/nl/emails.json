@@ -183,6 +183,7 @@
   "book_film_email.apology_intro": "Het boek van {kid_name} komt helaas niet meer voor Kerstmis aan, en dat spijt ons. Om het goed te maken, krijg je de voorleesvideo van het boek cadeau: elke bladzijde, voorgelezen, om samen te bekijken met Kerstmis. Het gedrukte boek volgt zo snel mogelijk.",
   "book_film_email.closing": "Veel kijkplezier samen!<br>Het Imagitime-team",
   "book_film_email.review_note": "De voorleesvideo van {kid_name} wordt nu gemaakt en is binnen 1 werkdag klaar. We mailen je zodra hij klaar is.",
+  "book_film_email.review_note_working_day": "De voorleesvideo van {kid_name} wordt nu gemaakt en is binnen 1 werkdag klaar. We mailen je zodra hij klaar is.",
   "book_film_email.print_soon": "Het boek van {kid_name} gaat binnenkort naar de drukker.",
   "book_film_email.check_pages": "Controleer elke pagina. Als je wijzigingen aanbrengt, klik dan onderaan de pagina op \"Goedkeuren voor het drukken\"; alle wijzigingen worden gebruikt voor zowel het gedrukte boek als de voorleesvideo.",
   "book_film_email.apology_pdf": "We geven je ook de digitale pdf van het boek van {kid_name}, om samen te lezen tot het gedrukte boek er is. Download hem met de knop hieronder en bewaar een kopie op je apparaat.",
