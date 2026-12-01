@@ -175,6 +175,7 @@
   "book_film_email.greeting_no_name": "Hallo,",
   "book_film_email.ready_intro": "das Vorlesevideo zum Buch von {kid_name} ist fertig: jede Seite des Buches, vorgelesen, zum gemeinsamen Anschauen.",
   "book_film_email.updated_intro": "wir haben das Vorlesevideo von {kid_name} mit Ihren Änderungen neu erstellt. Das neue Video ist fertig.",
+  "book_film_email.sound_fix_intro": "wir haben das Vorlesevideo von {kid_name} ganz neu aufgenommen. Das neue Video ist fertig.",
   "book_film_email.button": "Video ansehen",
   "book_film_email.where": "Sie finden es auf der Seite Ihres Buches. Dort können Sie es so oft ansehen und herunterladen, wie Sie möchten.",
   "book_film_email.apology_subject": "Ein Geschenk für {kid_name}, solange das Buch unterwegs ist",
