@@ -167,7 +167,7 @@
     },
     "morePhotosQuestion": "Want to improve the preview?",
     "differentPhotoQuestion": "Want to try a different photo?",
-    "orderPhotoQuestion": "Want to change a photo in {{name}}'s book?",
+    "orderPhotoQuestion": "Want to try a different photo of {{name}}?",
     "editPagesQuestion": "Want to edit page selection or add photos?",
     "buttons": {
       "editPageSelection": "Edit Page Selection",
@@ -314,8 +314,6 @@
         "shareAgain": "Tap again to share",
         "title": "{{name}}'s read-aloud video",
         "picturesHowChange": "Want to change a picture? Tap {{change}} on any page below to see other options, then tap {{approve}}. Your printed book and this video will both use your choices.",
-        "photoLine": "Want to try a different photo of {{name}}? {{action}}",
-        "photoAction": "Upload another photo",
         "nameAction": "Fix how it's said"
       },
       "remake": {
