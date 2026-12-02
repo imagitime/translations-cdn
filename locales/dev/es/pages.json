@@ -379,6 +379,7 @@
       "arrivesLabel": "Entrega estimada",
       "changesLabel": "Plazo para hacer cambios",
       "cancelLabel": "Cancelación gratuita",
+      "changesCancelLabel": "Cambios y cancelación",
       "hoursValue": "{{n}} horas",
       "freeValue": "Gratis",
       "differenceLink": "¿Tapa dura o tapa blanda?",

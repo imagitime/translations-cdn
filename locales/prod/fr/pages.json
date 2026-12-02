@@ -379,6 +379,7 @@
       "arrivesLabel": "Livraison estimée",
       "changesLabel": "Modifications possibles",
       "cancelLabel": "Annulation gratuite",
+      "changesCancelLabel": "Modifications et annulation",
       "hoursValue": "{{n}} heures",
       "freeValue": "Offerte",
       "differenceLink": "Relié ou broché ?",

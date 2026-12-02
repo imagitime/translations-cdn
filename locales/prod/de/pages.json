@@ -379,6 +379,7 @@
       "arrivesLabel": "Lieferung",
       "changesLabel": "Änderungen möglich",
       "cancelLabel": "Kostenlose Stornierung",
+      "changesCancelLabel": "Änderungen und Stornierung",
       "hoursValue": "{{n}} Stunden",
       "freeValue": "Kostenlos",
       "differenceLink": "Gebundene Ausgabe oder Taschenbuch?",

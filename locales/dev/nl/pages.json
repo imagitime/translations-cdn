@@ -379,6 +379,7 @@
       "arrivesLabel": "Bezorging",
       "changesLabel": "Wijzigingen mogelijk",
       "cancelLabel": "Gratis annuleren",
+      "changesCancelLabel": "Wijzigen en annuleren",
       "hoursValue": "{{n}} uur",
       "freeValue": "Gratis",
       "differenceLink": "Hardcover of paperback?",
