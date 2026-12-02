@@ -347,6 +347,10 @@
         "button": "Print {{name}}'s 'on its way' page",
         "hint": "to put under the tree",
         "title": "{{name}}'s book is on its way"
+      },
+      "teaser": {
+        "caption": "Preview of {{name}}'s read-aloud video",
+        "playLabel": "Play {{name}}'s read-aloud video"
       }
     }
   },
@@ -570,7 +574,11 @@
         "bannerLead": "🎄 Ordering for Christmas?",
         "title": "Add a read-aloud video of {{name}}'s book for Christmas Day?"
       },
-      "sheetSubheading": "Add any, or skip"
+      "sheetSubheading": "Add any, or skip",
+      "teaser": {
+        "caption": "Preview of {{name}}'s read-aloud video",
+        "playLabel": "Play {{name}}'s read-aloud video"
+      }
     }
   },
   "Dedication": {
