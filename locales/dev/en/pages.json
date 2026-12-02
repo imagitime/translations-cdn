@@ -277,7 +277,8 @@
         "placeholder": "e.g. LEE-um",
         "sampleLimit": "You've tried many spellings today. Please try again tomorrow.",
         "twoWordName": "For now, please contact us at {{email}} to change how a two-word name is said.",
-        "keepWords": "Please keep {{n}} words, one for each part of the name.",
+        "keepWords_one": "Please keep it to one word, like the name.",
+        "keepWords_other": "Please keep {{count}} words, one for each part of the name.",
         "pickTitle": "How should we say {{name}}'s name?",
         "loading": "Making a few ways to say it…",
         "pickHint": "Tap ▶ to hear each one, then pick the one that sounds right.",
@@ -299,7 +300,9 @@
       "onItsWay": {
         "lineBusinessDay": "You'll see it here within 1 business day of your order. We'll also email you once it's ready.",
         "lineWorkingDay": "You'll see it here within 1 working day of your order. We'll also email you once it's ready.",
-        "title": "We're making {{name}}'s read-aloud video"
+        "title": "We're making {{name}}'s read-aloud video",
+        "delayedTitle": "{{name}}'s read-aloud video is taking a little longer than usual",
+        "delayedLine": "We're giving it some extra care. We'll email you as soon as it's ready."
       },
       "playVideoLabel": "Play the video",
       "ready": {
@@ -314,10 +317,14 @@
         "picturesHow": "Want to change a picture? Swipe to the option you like on each page below, then tap {{approve}}. Your printed book and this video will both use your choices.",
         "updateAtPrint": "Your updated video will be ready when your book goes to print. We'll email you.",
         "remakingPrint": "We're updating your video to match your printed book.",
-        "nameAction": "Fix how it's said"
+        "nameAction": "Fix how it's said",
+        "remakeFailedRetry": "We couldn't make the new version just now. Your video is unchanged, and you can try again.",
+        "remakeFailedContact": "We couldn't make the new version. Your video is unchanged. Please contact us at {{email}} and we'll sort it out.",
+        "shareOffline": "We couldn't get the video just now. Check your internet connection, then tap Share again."
       },
       "remake": {
-        "unchanged": "Nothing has changed yet."
+        "unchanged": "Nothing has changed yet.",
+        "pagesUpdating": "Your book's pages are being updated. Try again in a few minutes."
       },
       "sampleCaption": "Example from our {{book}} book, read aloud",
       "sampleCaptionNoTitle": "Example of a read-aloud video",
