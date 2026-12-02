@@ -162,13 +162,6 @@
     }
   },
   "BookPreview": {
-    "ownVideoTeaser": {
-      "caption": "The start of {{name}}'s own read-aloud video",
-      "tapForSound": "Tap for sound",
-      "soundOn": "Sound on",
-      "restartWithSound": "↺ Restart with sound",
-      "playLabel": "Play {{name}}'s read-aloud video"
-    },
     "headings": {
       "pageTitle": "{{name}}'s Book Preview"
     },
@@ -354,6 +347,10 @@
         "yes": "Make it again",
         "cancel": "Cancel",
         "failedRetry": "We couldn't make it again just now. Your video is still here, and you can try once more."
+      },
+      "teaser": {
+        "caption": "Preview of {{name}}'s read-aloud video",
+        "playLabel": "Play {{name}}'s read-aloud video"
       }
     }
   },
@@ -577,7 +574,11 @@
         "title": "Add a read-aloud video of {{name}}'s book for Christmas Day?"
       },
       "yesLaunch": "Yes, add it – {{regular}} {{price}}",
-      "sheetSubheading": "Add any, or skip"
+      "sheetSubheading": "Add any, or skip",
+      "teaser": {
+        "caption": "Preview of {{name}}'s read-aloud video",
+        "playLabel": "Play {{name}}'s read-aloud video"
+      }
     }
   },
   "Dedication": {
