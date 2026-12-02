@@ -555,6 +555,16 @@
       "text": "After placing this order, if you order another book within 24 hours - shipping will automatically be free."
     },
     "bookFilm": {
+      "autoplay": {
+        "line": "Here's a sample read-aloud video, so you can see how it works.",
+        "label": "Sample video",
+        "sound": "Tap for sound",
+        "mute": "Mute",
+        "restart": "↺ Restart with sound",
+        "replay": "↺ Restart",
+        "endBusinessDay": "That was a {{seconds}}-second sample. {{name}}'s own video, with every page of {{name}}'s book read aloud, will be ready within 1 business day after you order.",
+        "endWorkingDay": "That was a {{seconds}}-second sample. {{name}}'s own video, with every page of {{name}}'s book read aloud, will be ready within 1 working day after you order."
+      },
       "back": "Back",
       "continueFree": "Continue",
       "includedFree": "Included free with your book",
