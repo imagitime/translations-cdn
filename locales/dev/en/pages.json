@@ -162,6 +162,13 @@
     }
   },
   "BookPreview": {
+    "ownVideoTeaser": {
+      "caption": "The start of {{name}}'s own read-aloud video",
+      "tapForSound": "Tap for sound",
+      "soundOn": "Sound on",
+      "restartWithSound": "↺ Restart with sound",
+      "playLabel": "Play {{name}}'s read-aloud video"
+    },
     "headings": {
       "pageTitle": "{{name}}'s Book Preview"
     },
