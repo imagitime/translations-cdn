@@ -227,6 +227,17 @@
       "reprintSupportInstruction": "Bitte antworten Sie auf die E-Mail, die Sie von <strong>{{supportEmail}}</strong> erhalten haben, damit wir das Buch drucken lassen können.",
       "pdfPendingNotice": "Deine digitale PDF-Kopie wird dir per E-Mail zugesendet, sobald dein Buch genehmigt und in den Druck gegeben wurde."
     },
+    "cleanup": {
+      "titleExpired": "This preview has expired.",
+      "unsavedBody": "To protect your child's privacy, we delete previews that weren't saved, along with the uploaded photos, 24 hours after they're made.",
+      "savedBody": "This preview was made more than a year ago. To protect your child's privacy, we delete saved previews and their photos after 12 months.",
+      "titleUnavailable": "This preview is no longer available.",
+      "orderedBody": "This book was ordered more than a year ago. Its preview and photos have since been deleted to protect your child's privacy.",
+      "orderedSupport": "Questions about your order? Write to support@imagitime.com",
+      "titleDeleted": "This preview has been deleted.",
+      "requestBody": "This preview, its photos and the details used to make it were deleted at your request.",
+      "makeAnother": "Make Another Book"
+    },
     "timer": {
       "message": "Das Buch von {{name}} wird erstellt ..."
     },
