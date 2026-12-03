@@ -227,6 +227,17 @@
       "reprintSupportInstruction": "Beantwoord de e-mail die je hebt ontvangen van <strong>{{supportEmail}}</strong> om dit boek te laten drukken.",
       "pdfPendingNotice": "Je digitale kopie (pdf) wordt naar je gemaild zodra je boek is goedgekeurd en naar de drukker is gestuurd."
     },
+    "cleanup": {
+      "titleExpired": "This preview has expired.",
+      "unsavedBody": "To protect your child's privacy, we delete previews that weren't saved, along with the uploaded photos, 24 hours after they're made.",
+      "savedBody": "This preview was made more than a year ago. To protect your child's privacy, we delete saved previews and their photos after 12 months.",
+      "titleUnavailable": "This preview is no longer available.",
+      "orderedBody": "This book was ordered more than a year ago. Its preview and photos have since been deleted to protect your child's privacy.",
+      "orderedSupport": "Questions about your order? Write to support@imagitime.com",
+      "titleDeleted": "This preview has been deleted.",
+      "requestBody": "This preview, its photos and the details used to make it were deleted at your request.",
+      "makeAnother": "Make Another Book"
+    },
     "timer": {
       "message": "Het boek van {{name}} wordt gemaakt..."
     },
