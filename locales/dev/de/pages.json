@@ -226,6 +226,17 @@
       "reprintSupportInstruction": "Bitte antworten Sie auf die E-Mail, die Sie von <strong>{{supportEmail}}</strong> erhalten haben, damit wir das Buch drucken lassen können.",
       "pdfPendingNotice": "Deine digitale PDF-Kopie wird dir per E-Mail zugesendet, sobald dein Buch genehmigt und in den Druck gegeben wurde."
     },
+    "cleanup": {
+      "titleExpired": "Diese Vorschau ist abgelaufen.",
+      "unsavedBody": "Zum Schutz der Privatsphäre Ihres Kindes löschen wir nicht gespeicherte Vorschauen samt den hochgeladenen Fotos 24 Stunden nach ihrer Erstellung.",
+      "savedBody": "Diese Vorschau wurde vor mehr als einem Jahr erstellt. Zum Schutz der Privatsphäre Ihres Kindes löschen wir gespeicherte Vorschauen und die dazugehörigen Fotos nach 12 Monaten.",
+      "titleUnavailable": "Diese Vorschau ist nicht mehr verfügbar.",
+      "orderedBody": "Dieses Buch wurde vor mehr als einem Jahr bestellt. Die Vorschau und die Fotos wurden inzwischen gelöscht, um die Privatsphäre Ihres Kindes zu schützen.",
+      "orderedSupport": "Sie haben Fragen zu Ihrer Bestellung? Schreiben Sie an support@imagitime.com",
+      "titleDeleted": "Diese Vorschau wurde gelöscht.",
+      "requestBody": "Diese Vorschau, die Fotos und die dafür verwendeten Angaben wurden auf Ihren Wunsch gelöscht.",
+      "makeAnother": "Neues Buch erstellen"
+    },
     "timer": {
       "message": "Das Buch von {{name}} wird erstellt ..."
     },

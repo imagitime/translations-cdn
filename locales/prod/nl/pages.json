@@ -226,6 +226,17 @@
       "reprintSupportInstruction": "Beantwoord de e-mail die je hebt ontvangen van <strong>{{supportEmail}}</strong> om dit boek te laten drukken.",
       "pdfPendingNotice": "Je digitale kopie (pdf) wordt naar je gemaild zodra je boek is goedgekeurd en naar de drukker is gestuurd."
     },
+    "cleanup": {
+      "titleExpired": "Dit boekvoorbeeld is verlopen.",
+      "unsavedBody": "Om de privacy van je kind te beschermen, verwijderen we boekvoorbeelden die niet zijn opgeslagen, samen met de geüploade foto’s, 24 uur nadat ze zijn gemaakt.",
+      "savedBody": "Dit boekvoorbeeld is meer dan een jaar geleden gemaakt. Om de privacy van je kind te beschermen, verwijderen we opgeslagen boekvoorbeelden en de bijbehorende foto’s na 12 maanden.",
+      "titleUnavailable": "Dit boekvoorbeeld is niet meer beschikbaar.",
+      "orderedBody": "Dit boek is meer dan een jaar geleden besteld. Het boekvoorbeeld en de foto’s zijn inmiddels verwijderd om de privacy van je kind te beschermen.",
+      "orderedSupport": "Vragen over je bestelling? Mail naar support@imagitime.com",
+      "titleDeleted": "Dit boekvoorbeeld is verwijderd.",
+      "requestBody": "Dit boekvoorbeeld, de foto’s en de gegevens waarmee het is gemaakt, zijn op jouw verzoek verwijderd.",
+      "makeAnother": "Nog een boek maken"
+    },
     "timer": {
       "message": "Het boek van {{name}} wordt gemaakt..."
     },

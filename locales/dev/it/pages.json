@@ -226,6 +226,17 @@
       "reprintSupportInstruction": "Rispondi all’email che hai ricevuto da <strong>{{supportEmail}}</strong> per mandare questo libro in stampa.",
       "pdfPendingNotice": "La tua copia digitale in PDF ti verrà inviata via email quando il libro sarà approvato e mandato in stampa."
     },
+    "cleanup": {
+      "titleExpired": "Questa anteprima è scaduta.",
+      "unsavedBody": "Per proteggere la privacy di tuo figlio o tua figlia, eliminiamo le anteprime non salvate, insieme alle foto caricate, 24 ore dopo la creazione.",
+      "savedBody": "Questa anteprima è stata creata più di un anno fa. Per proteggere la privacy di tuo figlio o tua figlia, eliminiamo le anteprime salvate e le relative foto dopo 12 mesi.",
+      "titleUnavailable": "Questa anteprima non è più disponibile.",
+      "orderedBody": "Questo libro è stato ordinato più di un anno fa. Da allora l’anteprima e le foto sono state eliminate per proteggere la privacy di tuo figlio o tua figlia.",
+      "orderedSupport": "Domande sul tuo ordine? Scrivi a support@imagitime.com",
+      "titleDeleted": "Questa anteprima è stata eliminata.",
+      "requestBody": "Questa anteprima, le foto e i dati usati per crearla sono stati eliminati su tua richiesta.",
+      "makeAnother": "Crea un altro libro"
+    },
     "timer": {
       "message": "Stiamo creando il libro di {{name}}..."
     },

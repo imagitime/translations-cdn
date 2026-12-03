@@ -226,6 +226,17 @@
       "reprintSupportInstruction": "Merci de répondre à l’e-mail que vous avez reçu de <strong>{{supportEmail}}</strong> afin que nous puissions lancer l’impression de ce livre.",
       "pdfPendingNotice": "Votre copie numérique en PDF vous sera envoyée par e-mail une fois votre livre approuvé et envoyé à l’impression."
     },
+    "cleanup": {
+      "titleExpired": "Cet aperçu a expiré.",
+      "unsavedBody": "Pour protéger la vie privée de votre enfant, nous supprimons les aperçus non enregistrés, ainsi que les photos téléchargées, 24 heures après leur création.",
+      "savedBody": "Cet aperçu a été créé il y a plus d’un an. Pour protéger la vie privée de votre enfant, nous supprimons les aperçus enregistrés et leurs photos au bout de 12 mois.",
+      "titleUnavailable": "Cet aperçu n’est plus disponible.",
+      "orderedBody": "Ce livre a été commandé il y a plus d’un an. Son aperçu et ses photos ont depuis été supprimés pour protéger la vie privée de votre enfant.",
+      "orderedSupport": "Des questions sur votre commande ? Contactez-nous à support@imagitime.com",
+      "titleDeleted": "Cet aperçu a été supprimé.",
+      "requestBody": "Cet aperçu, ses photos et les informations utilisées pour le créer ont été supprimés à votre demande.",
+      "makeAnother": "Créer un nouveau livre"
+    },
     "timer": {
       "message": "Création du livre pour {{name}} en cours..."
     },
