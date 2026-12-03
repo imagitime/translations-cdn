@@ -462,6 +462,7 @@
       "arrivesLabel": "Arrives",
       "changesLabel": "Changes allowed",
       "cancelLabel": "Free cancellation",
+      "changesCancelLabel": "Changes and cancellation",
       "hoursValue": "{{n}} hours",
       "freeValue": "Free",
       "differenceLink": "Hardcover vs paperback?",
