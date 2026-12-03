@@ -379,6 +379,7 @@
       "arrivesLabel": "Consegna",
       "changesLabel": "Modifiche possibili",
       "cancelLabel": "Annullamento gratuito",
+      "changesCancelLabel": "Modifiche e annullamento",
       "hoursValue": "{{n}} ore",
       "freeValue": "Gratuita",
       "differenceLink": "Copertina rigida o flessibile?",
