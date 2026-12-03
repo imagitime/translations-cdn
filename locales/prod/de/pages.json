@@ -233,6 +233,7 @@
       "titleUnavailable": "Diese Vorschau ist nicht mehr verfügbar.",
       "orderedBody": "Dieses Buch wurde vor mehr als einem Jahr bestellt. Die Vorschau und die Fotos wurden inzwischen gelöscht, um die Privatsphäre Ihres Kindes zu schützen.",
       "orderedSupport": "Sie haben Fragen zu Ihrer Bestellung? Schreiben Sie an support@imagitime.com",
+      "filmDeleted": "Das Vorlesevideo wurde ebenfalls gelöscht.",
       "titleDeleted": "Diese Vorschau wurde gelöscht.",
       "requestBody": "Diese Vorschau, die Fotos und die dafür verwendeten Angaben wurden auf Ihren Wunsch gelöscht.",
       "makeAnother": "Neues Buch erstellen"
@@ -330,6 +331,15 @@
           "author": "Jake C"
         }
       ]
+    },
+    "bookFilm": {
+      "ready": {
+        "keepUntil": "Verfügbar bis zum {{date}}: Laden Sie es herunter, um es zu behalten."
+      },
+      "expired": {
+        "line": "Dieses Video wurde am {{date}} zusammen mit den Bildern des Buches gelöscht.",
+        "lineNoDate": "Dieses Video wurde zusammen mit den Bildern des Buches gelöscht."
+      }
     }
   },
   "ContactDetails": {

@@ -233,6 +233,7 @@
       "titleUnavailable": "Dit boekvoorbeeld is niet meer beschikbaar.",
       "orderedBody": "Dit boek is meer dan een jaar geleden besteld. Het boekvoorbeeld en de foto’s zijn inmiddels verwijderd om de privacy van je kind te beschermen.",
       "orderedSupport": "Vragen over je bestelling? Mail naar support@imagitime.com",
+      "filmDeleted": "De voorleesvideo is ook verwijderd.",
       "titleDeleted": "Dit boekvoorbeeld is verwijderd.",
       "requestBody": "Dit boekvoorbeeld, de foto’s en de gegevens waarmee het is gemaakt, zijn op jouw verzoek verwijderd.",
       "makeAnother": "Nog een boek maken"
@@ -330,6 +331,15 @@
           "author": "Jake C"
         }
       ]
+    },
+    "bookFilm": {
+      "ready": {
+        "keepUntil": "Beschikbaar tot en met {{date}}: download hem om hem te bewaren."
+      },
+      "expired": {
+        "line": "Deze video is op {{date}} verwijderd, samen met de afbeeldingen van het boek.",
+        "lineNoDate": "Deze video is samen met de afbeeldingen van het boek verwijderd."
+      }
     }
   },
   "ContactDetails": {

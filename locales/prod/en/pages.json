@@ -234,6 +234,7 @@
       "titleUnavailable": "This preview is no longer available.",
       "orderedBody": "This book was ordered more than a year ago. Its preview and photos have since been deleted to protect your child's privacy.",
       "orderedSupport": "Questions about your order? Write to support@imagitime.com",
+      "filmDeleted": "The read-aloud video has been deleted as well.",
       "titleDeleted": "This preview has been deleted.",
       "requestBody": "This preview, its photos and the details used to make it were deleted at your request.",
       "makeAnother": "Make Another Book"
@@ -325,7 +326,12 @@
         "shareAgain": "Tap again to share",
         "title": "{{name}}'s read-aloud video",
         "picturesHowChange": "Want to change a picture? Tap {{change}} on any page below to see other options, then tap {{approve}}. Your printed book and this video will both use your choices.",
-        "nameAction": "Fix how it's said"
+        "nameAction": "Fix how it's said",
+        "keepUntil": "Available until {{date}}: download it to keep it."
+      },
+      "expired": {
+        "line": "This video was deleted on {{date}}, together with the book's pictures.",
+        "lineNoDate": "This video was deleted together with the book's pictures."
       },
       "remake": {
         "unchanged": "Nothing has changed yet."

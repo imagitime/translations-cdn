@@ -233,6 +233,7 @@
       "titleUnavailable": "Esta vista previa ya no está disponible.",
       "orderedBody": "Este libro se pidió hace más de un año. Desde entonces, hemos eliminado su vista previa y sus fotos para proteger la privacidad de tu hijo o hija.",
       "orderedSupport": "¿Alguna pregunta sobre tu pedido? Contacta con support@imagitime.com",
+      "filmDeleted": "También hemos eliminado el vídeo leído en voz alta.",
       "titleDeleted": "Esta vista previa se ha eliminado.",
       "requestBody": "Hemos eliminado esta vista previa, sus fotos y los datos que se usaron para crearla, tal como nos pediste.",
       "makeAnother": "Crear otro libro"
@@ -330,6 +331,15 @@
           "author": "Javier C"
         }
       ]
+    },
+    "bookFilm": {
+      "ready": {
+        "keepUntil": "Disponible hasta el {{date}}: descárgalo para conservarlo."
+      },
+      "expired": {
+        "line": "Este vídeo se eliminó el {{date}}, junto con las imágenes del libro.",
+        "lineNoDate": "Este vídeo se eliminó junto con las imágenes del libro."
+      }
     }
   },
   "ContactDetails": {
