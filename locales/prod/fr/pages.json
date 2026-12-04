@@ -233,6 +233,7 @@
       "titleUnavailable": "Cet aperçu n’est plus disponible.",
       "orderedBody": "Ce livre a été commandé il y a plus d’un an. Son aperçu et ses photos ont depuis été supprimés pour protéger la vie privée de votre enfant.",
       "orderedSupport": "Des questions sur votre commande ? Contactez-nous à support@imagitime.com",
+      "filmDeleted": "La vidéo lue à voix haute a également été supprimée.",
       "titleDeleted": "Cet aperçu a été supprimé.",
       "requestBody": "Cet aperçu, ses photos et les informations utilisées pour le créer ont été supprimés à votre demande.",
       "makeAnother": "Créer un nouveau livre"
@@ -330,6 +331,15 @@
           "author": "Jake C"
         }
       ]
+    },
+    "bookFilm": {
+      "ready": {
+        "keepUntil": "Disponible jusqu’au {{date}} : téléchargez-la pour la conserver."
+      },
+      "expired": {
+        "line": "Cette vidéo a été supprimée le {{date}}, avec les images du livre.",
+        "lineNoDate": "Cette vidéo a été supprimée avec les images du livre."
+      }
     }
   },
   "ContactDetails": {
