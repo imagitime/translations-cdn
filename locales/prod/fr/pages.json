@@ -409,7 +409,13 @@
         "pagesUpdating": "Mise à jour des pages en cours. Réessayez dans quelques minutes.",
         "unchanged": "Rien n’a encore changé."
       },
-      "supportLine": "Cette vidéo ne peut plus être modifiée. Écrivez-nous à {{email}} : nous vous aiderons."
+      "supportLine": "Cette vidéo ne peut plus être modifiée. Écrivez-nous à {{email}} : nous vous aiderons.",
+      "tryAgain": "Un problème est survenu. Réessayez.",
+      "print": {
+        "title": "Le livre pour {{name}} est en route",
+        "button": "Imprimer la page « en route » pour {{name}}",
+        "hint": "à glisser sous le sapin"
+      }
     }
   },
   "ContactDetails": {
@@ -621,7 +627,8 @@
         "caption": "Extrait de la lecture en vidéo pour {{name}}",
         "playLabel": "Lancer la lecture en vidéo pour {{name}}"
       },
-      "point3": "Prononciation du prénom {{name}} modifiable après la commande"
+      "point3": "Prononciation du prénom {{name}} modifiable après la commande",
+      "back": "Retour"
     }
   },
   "Dedication": {

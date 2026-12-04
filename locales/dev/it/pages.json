@@ -409,7 +409,13 @@
         "pagesUpdating": "Stiamo aggiornando le pagine del libro. Riprova tra qualche minuto.",
         "unchanged": "Non è ancora cambiato nulla."
       },
-      "supportLine": "Questo video non può più essere modificato. Scrivi a {{email}} e ti aiuteremo."
+      "supportLine": "Questo video non può più essere modificato. Scrivi a {{email}} e ti aiuteremo.",
+      "tryAgain": "Qualcosa è andato storto. Riprova.",
+      "print": {
+        "title": "Il libro di {{name}} è in arrivo",
+        "button": "Stampa la pagina «in arrivo» di {{name}}",
+        "hint": "da mettere sotto l’albero"
+      }
     }
   },
   "ContactDetails": {
@@ -621,7 +627,8 @@
         "caption": "Estratto del video del libro letto ad alta voce",
         "playLabel": "Riproduci il video del libro di {{name}} letto ad alta voce"
       },
-      "point3": "Dopo l’ordine potrai cambiare la pronuncia del nome di {{name}}"
+      "point3": "Dopo l’ordine potrai cambiare la pronuncia del nome di {{name}}",
+      "back": "Indietro"
     }
   },
   "Dedication": {
