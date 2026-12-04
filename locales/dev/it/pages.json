@@ -334,12 +334,82 @@
     },
     "bookFilm": {
       "ready": {
-        "keepUntil": "Disponibile fino al giorno {{date}}: scaricalo per conservarlo."
+        "keepUntil": "Disponibile fino al giorno {{date}}: scaricalo per conservarlo.",
+        "title": "Il video del libro di {{name}} letto ad alta voce",
+        "download": "Scarica",
+        "share": "Condividi",
+        "preparing": "In corso…",
+        "shareAgain": "Tocca di nuovo e condividi",
+        "shareOffline": "Non siamo riusciti a caricare il video. Controlla la connessione, poi tocca di nuovo Condividi.",
+        "nameQuestion": "Il nome di {{name}} non suona proprio giusto? {{action}}",
+        "nameAction": "Correggi la pronuncia",
+        "picturesHow": "Vuoi cambiare un’immagine? In ogni pagina qui sotto scorri fino all’opzione che preferisci, poi tocca {{approve}}. Il libro stampato e questo video useranno le tue scelte.",
+        "picturesHowChange": "Vuoi cambiare un’immagine? Tocca {{change}} in una pagina qui sotto per vedere altre opzioni, poi tocca {{approve}}. Il libro stampato e questo video useranno le tue scelte.",
+        "remaking": "Stiamo creando una nuova versione. Questa resta qui finché non sarà pronta.",
+        "updateAtPrint": "Il tuo video aggiornato sarà pronto quando il libro andrà in stampa. Ti invieremo un’email.",
+        "remakingPrint": "Stiamo aggiornando il video in base al libro stampato.",
+        "remakeFailedRetry": "Non siamo riusciti a creare la nuova versione. Il tuo video è invariato e puoi riprovare.",
+        "remakeFailedContact": "Non siamo riusciti a creare la nuova versione. Il tuo video è invariato. Scrivici a {{email}} e sistemeremo tutto."
       },
       "expired": {
         "line": "Questo video è stato eliminato il giorno {{date}}, insieme alle immagini del libro.",
         "lineNoDate": "Questo video è stato eliminato insieme alle immagini del libro."
-      }
+      },
+      "sample": {
+        "line": "Ecco il video di un libro letto ad alta voce, per vedere com’è.",
+        "label": "Video di esempio",
+        "sound": "Attiva l’audio",
+        "restart": "↺ Riavvia con l’audio",
+        "replay": "↺ Riavvia",
+        "mute": "Disattiva l’audio",
+        "endBusinessDay": "Era un esempio di {{seconds}} secondi. Il video di {{name}}, con ogni pagina del libro letta ad alta voce, sarà pronto entro 1 giorno lavorativo dall’ordine."
+      },
+      "offer": {
+        "title": "Vuoi il video del libro di {{name}} letto ad alta voce?",
+        "button": "Acquista il video – {{price}}"
+      },
+      "onItsWay": {
+        "title": "Stiamo preparando il video del libro di {{name}} letto ad alta voce",
+        "lineBusinessDay": "Lo vedrai qui entro 1 giorno lavorativo dall’ordine. Ti invieremo anche un’email appena sarà pronto.",
+        "delayedTitle": "Il video del libro di {{name}} letto ad alta voce richiede più del previsto",
+        "delayedLine": "Gli stiamo dedicando molta cura. Ti invieremo un’email appena sarà pronto."
+      },
+      "playVideoLabel": "Riproduci il video",
+      "nameFix": {
+        "pickTitle": "Come pronunciamo il nome di {{name}}?",
+        "pickHint": "Tocca ▶ per ascoltare, poi scegli la versione giusta.",
+        "asPrinted": "come è scritto",
+        "playOption": "Ascolta {{spelling}}",
+        "typeOwn": "Non vanno bene? Scrivilo come si pronuncia",
+        "placeholder": "es. LE-o",
+        "hint": "Scrivilo in sillabe, con la parte accentata in maiuscolo.",
+        "hear": "Ascolta",
+        "yourSpelling": "la tua versione",
+        "useThis": "Usa questa e aggiorna il video",
+        "loading": "Prepariamo alcune pronunce…",
+        "keepWords_other": "Mantieni {{count}} parole, una per ogni parte del nome.",
+        "keepWords_one": "Usa una sola parola, come nel nome.",
+        "oneWordPerNameWord": "Usa una parola per ogni parola del nome, unendo i suoni con trattini (es. Au-RO-ra, non Au RO ra).",
+        "badRespelling": "Usa solo lettere (spazi, - ' e . vanno bene).",
+        "noSample": "Ora non possiamo riprodurre un esempio, ma abbiamo salvato questa versione.",
+        "sampleLimit": "Oggi hai provato molte versioni. Riprova domani.",
+        "twoWordName": "Per ora, scrivici a {{email}} per cambiare la pronuncia di un nome composto da due parole.",
+        "limitReached": "Hai usato tutte le {{count}} modifiche del nome. Il tuo video lo pronuncia «{{spelling}}». Serve aiuto? {{contact}}",
+        "contactUs": "Contattaci"
+      },
+      "soundFix": {
+        "link": "Qualcosa non suona bene? {{action}}",
+        "action": "Rifai il video",
+        "confirm": "Registreremo di nuovo tutto il video, da capo. Puoi farlo una sola volta.",
+        "yes": "Rifai il video",
+        "cancel": "Annulla",
+        "failedRetry": "Non siamo riusciti a rifarlo. Il tuo video è ancora qui e puoi provare ancora una volta."
+      },
+      "remake": {
+        "pagesUpdating": "Stiamo aggiornando le pagine del libro. Riprova tra qualche minuto.",
+        "unchanged": "Non è ancora cambiato nulla."
+      },
+      "supportLine": "Questo video non può più essere modificato. Scrivi a {{email}} e ti aiuteremo."
     }
   },
   "ContactDetails": {
@@ -527,6 +597,31 @@
     "freeShipping": {
       "title": "Come ottenere la spedizione gratuita",
       "text": "Dopo questo ordine, se ne effettui un altro entro 24 ore, la spedizione sarà automaticamente gratuita."
+    },
+    "bookFilm": {
+      "title": "Vuoi aggiungere il video del libro di {{name}} letto ad alta voce?",
+      "sampleCaption": "Esempio dal nostro libro {{book}}, letto ad alta voce",
+      "playLabel": "Riproduci il video di esempio",
+      "point1": "Ogni pagina del libro di {{name}}, letta ad alta voce con il suo nome",
+      "point2BusinessDay": "Pronto entro 1 giorno lavorativo dall’ordine",
+      "yes": "Sì, aggiungilo – {{price}}",
+      "no": "No grazie, continua",
+      "sampleCaptionOwnBook": "Esempio di questo libro, letto ad alta voce",
+      "sampleCaptionNoTitle": "Esempio di video del libro letto ad alta voce",
+      "autoplay": {
+        "line": "Ecco il video di un libro letto ad alta voce, per vedere com’è.",
+        "label": "Video di esempio",
+        "sound": "Attiva l’audio",
+        "restart": "↺ Riavvia con l’audio",
+        "replay": "↺ Riavvia",
+        "mute": "Disattiva l’audio",
+        "endBusinessDay": "Era un esempio di {{seconds}} secondi. Il video di {{name}}, con ogni pagina del libro letta ad alta voce, sarà pronto entro 1 giorno lavorativo dall’ordine."
+      },
+      "teaser": {
+        "caption": "Estratto del video del libro letto ad alta voce",
+        "playLabel": "Riproduci il video del libro di {{name}} letto ad alta voce"
+      },
+      "point3": "Dopo l’ordine potrai cambiare la pronuncia del nome di {{name}}"
     }
   },
   "Dedication": {
