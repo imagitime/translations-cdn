@@ -415,6 +415,13 @@
         "title": "Het boek van {{name}} is onderweg",
         "button": "Print de ‘onderweg’-pagina van {{name}}",
         "hint": "voor onder de kerstboom"
+      },
+      "christmas": {
+        "offerTitle": "Wil je een voorleesvideo van het boek van {{name}} voor Kerst?",
+        "subAOrderedBusinessDay": "De meeste boeken die op {{date}} zijn besteld, komen nog vóór Kerst aan. De video is binnen 1 werkdag klaar, zodat je er meteen van kunt genieten.",
+        "subBBusinessDay": "Je gedrukte boek komt mogelijk pas na Kerst aan; de video is binnen 1 werkdag klaar.",
+        "subCBusinessDay": "Je gedrukte boek komt hoogstwaarschijnlijk pas na Kerst aan; de video is binnen 1 werkdag klaar.",
+        "subDBusinessDay": "Je gedrukte boek komt pas na Kerst aan; de video is binnen 1 werkdag klaar, op tijd voor Kerst."
       }
     }
   },
@@ -628,7 +635,20 @@
         "playLabel": "Voorleesvideo van {{name}} afspelen"
       },
       "point3": "Na je bestelling kun je de uitspraak van de naam {{name}} aanpassen",
-      "back": "Terug"
+      "back": "Terug",
+      "christmas": {
+        "title": "Een voorleesvideo van het boek van {{name}} toevoegen voor Kerst?",
+        "bannerLead": "🎄 Bestel je voor Kerst?",
+        "bannerA": "De meeste boeken die vandaag worden besteld, komen nog vóór Kerst aan.",
+        "bannerB": "Boeken die vandaag worden besteld, komen mogelijk pas na Kerst aan.",
+        "bannerC": "Boeken die vandaag worden besteld, komen hoogstwaarschijnlijk pas na Kerst aan.",
+        "bannerD": "Boeken die vandaag worden besteld, komen pas na Kerst aan.",
+        "bannerVideoBusinessDay": "In de volgende stap kun je de voorleesvideo erbij bestellen. Die is binnen 1 werkdag klaar, op tijd voor Kerst.",
+        "subABusinessDay": "De meeste boeken die vandaag worden besteld, komen nog vóór Kerst aan. De video is binnen 1 werkdag klaar, zodat je er meteen van kunt genieten.",
+        "subBBusinessDay": "Je gedrukte boek komt mogelijk pas na Kerst aan; de video is binnen 1 werkdag klaar.",
+        "subCBusinessDay": "Je gedrukte boek komt hoogstwaarschijnlijk pas na Kerst aan; de video is binnen 1 werkdag klaar.",
+        "subDBusinessDay": "Je gedrukte boek komt pas na Kerst aan; de video is binnen 1 werkdag klaar, op tijd voor Kerst."
+      }
     }
   },
   "Dedication": {

@@ -415,6 +415,13 @@
         "title": "Il libro di {{name}} è in arrivo",
         "button": "Stampa la pagina «in arrivo» di {{name}}",
         "hint": "da mettere sotto l’albero"
+      },
+      "christmas": {
+        "offerTitle": "Vuoi ricevere il video del libro di {{name}} letto ad alta voce per il giorno di Natale?",
+        "subAOrderedBusinessDay": "La maggior parte dei libri ordinati in data {{date}} arriva ancora entro Natale. Il video è pronto entro 1 giorno lavorativo, così puoi iniziare a godertelo subito.",
+        "subBBusinessDay": "Il tuo libro stampato potrebbe arrivare dopo Natale; il video è pronto entro 1 giorno lavorativo.",
+        "subCBusinessDay": "Molto probabilmente il tuo libro stampato arriverà dopo Natale; il video è pronto entro 1 giorno lavorativo.",
+        "subDBusinessDay": "Il tuo libro stampato arriverà dopo Natale; il video è pronto entro 1 giorno lavorativo, in tempo per il giorno di Natale."
       }
     }
   },
@@ -628,7 +635,20 @@
         "playLabel": "Riproduci il video del libro di {{name}} letto ad alta voce"
       },
       "point3": "Dopo l’ordine potrai cambiare la pronuncia del nome di {{name}}",
-      "back": "Indietro"
+      "back": "Indietro",
+      "christmas": {
+        "title": "Vuoi aggiungere il video del libro di {{name}} letto ad alta voce per il giorno di Natale?",
+        "bannerLead": "🎄 Ordini per Natale?",
+        "bannerA": "La maggior parte dei libri ordinati oggi arriva ancora entro Natale.",
+        "bannerB": "I libri ordinati oggi potrebbero arrivare dopo Natale.",
+        "bannerC": "I libri ordinati oggi arriveranno molto probabilmente dopo Natale.",
+        "bannerD": "I libri ordinati oggi arriveranno dopo Natale.",
+        "bannerVideoBusinessDay": "Nel prossimo passaggio puoi aggiungere il video del libro letto ad alta voce. È pronto entro 1 giorno lavorativo, in tempo per il giorno di Natale.",
+        "subABusinessDay": "La maggior parte dei libri ordinati oggi arriva ancora entro Natale. Il video è pronto entro 1 giorno lavorativo, così puoi iniziare a godertelo subito.",
+        "subBBusinessDay": "Il tuo libro stampato potrebbe arrivare dopo Natale; il video è pronto entro 1 giorno lavorativo.",
+        "subCBusinessDay": "Molto probabilmente il tuo libro stampato arriverà dopo Natale; il video è pronto entro 1 giorno lavorativo.",
+        "subDBusinessDay": "Il tuo libro stampato arriverà dopo Natale; il video è pronto entro 1 giorno lavorativo, in tempo per il giorno di Natale."
+      }
     }
   },
   "Dedication": {

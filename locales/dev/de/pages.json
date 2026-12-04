@@ -415,6 +415,13 @@
         "title": "Das Buch von {{name}} ist unterwegs",
         "button": "„Unterwegs“-Seite für {{name}} drucken",
         "hint": "für unter den Weihnachtsbaum"
+      },
+      "christmas": {
+        "offerTitle": "Ein Vorlesevideo zum Buch von {{name}} für Weihnachten dazubestellen?",
+        "subAOrderedBusinessDay": "Die meisten am {{date}} bestellten Bücher kommen noch vor Weihnachten an. Das Video ist innerhalb von 1 Werktag fertig, sodass Sie es gleich genießen können.",
+        "subBBusinessDay": "Ihr gedrucktes Buch kommt möglicherweise erst nach Weihnachten an; das Video ist innerhalb von 1 Werktag fertig.",
+        "subCBusinessDay": "Ihr gedrucktes Buch kommt sehr wahrscheinlich erst nach Weihnachten an; das Video ist innerhalb von 1 Werktag fertig.",
+        "subDBusinessDay": "Ihr gedrucktes Buch kommt erst nach Weihnachten an; das Video ist innerhalb von 1 Werktag fertig – rechtzeitig zu Weihnachten."
       }
     }
   },
@@ -628,7 +635,20 @@
         "playLabel": "Vorlesevideo von {{name}} abspielen"
       },
       "point3": "Die Aussprache von {{name}} können Sie nach der Bestellung ändern",
-      "back": "Zurück"
+      "back": "Zurück",
+      "christmas": {
+        "title": "Ein Vorlesevideo zum Buch von {{name}} für Weihnachten hinzufügen?",
+        "bannerLead": "🎄 Bestellen Sie für Weihnachten?",
+        "bannerA": "Die meisten heute bestellten Bücher kommen noch vor Weihnachten an.",
+        "bannerB": "Heute bestellte Bücher kommen möglicherweise erst nach Weihnachten an.",
+        "bannerC": "Heute bestellte Bücher kommen sehr wahrscheinlich erst nach Weihnachten an.",
+        "bannerD": "Heute bestellte Bücher kommen erst nach Weihnachten an.",
+        "bannerVideoBusinessDay": "Im nächsten Schritt können Sie das Vorlesevideo dazubestellen. Es ist innerhalb von 1 Werktag fertig – rechtzeitig zu Weihnachten.",
+        "subABusinessDay": "Die meisten heute bestellten Bücher kommen noch vor Weihnachten an. Das Video ist innerhalb von 1 Werktag fertig, sodass Sie es gleich genießen können.",
+        "subBBusinessDay": "Ihr gedrucktes Buch kommt möglicherweise erst nach Weihnachten an; das Video ist innerhalb von 1 Werktag fertig.",
+        "subCBusinessDay": "Ihr gedrucktes Buch kommt sehr wahrscheinlich erst nach Weihnachten an; das Video ist innerhalb von 1 Werktag fertig.",
+        "subDBusinessDay": "Ihr gedrucktes Buch kommt erst nach Weihnachten an; das Video ist innerhalb von 1 Werktag fertig – rechtzeitig zu Weihnachten."
+      }
     }
   },
   "Dedication": {
