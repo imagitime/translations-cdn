@@ -415,6 +415,13 @@
         "title": "El libro de {{name}} está en camino",
         "button": "Imprimir la página «en camino» de {{name}}",
         "hint": "para poner bajo el árbol"
+      },
+      "christmas": {
+        "offerTitle": "¿Quieres un vídeo leído en voz alta del libro de {{name}} para el día de Navidad?",
+        "subAOrderedBusinessDay": "La mayoría de los libros pedidos el {{date}} aún llegan antes de Navidad. El vídeo está listo en 1 día laborable, así que puedes empezar a disfrutarlo enseguida.",
+        "subBBusinessDay": "Tu libro impreso puede llegar después de Navidad; el vídeo está listo en 1 día laborable.",
+        "subCBusinessDay": "Lo más probable es que tu libro impreso llegue después de Navidad; el vídeo está listo en 1 día laborable.",
+        "subDBusinessDay": "Tu libro impreso llegará después de Navidad; el vídeo está listo en 1 día laborable, a tiempo para el día de Navidad."
       }
     }
   },
@@ -628,7 +635,20 @@
         "playLabel": "Reproducir el vídeo leído en voz alta de {{name}}"
       },
       "point3": "Podrás cambiar cómo se dice el nombre de {{name}} tras tu pedido",
-      "back": "Volver"
+      "back": "Volver",
+      "christmas": {
+        "title": "¿Añadir un vídeo leído en voz alta del libro de {{name}} para el día de Navidad?",
+        "bannerLead": "🎄 ¿Lo pides para Navidad?",
+        "bannerA": "La mayoría de los libros pedidos hoy aún llegan antes de Navidad.",
+        "bannerB": "Los libros pedidos hoy pueden llegar después de Navidad.",
+        "bannerC": "Lo más probable es que los libros pedidos hoy lleguen después de Navidad.",
+        "bannerD": "Los libros pedidos hoy llegarán después de Navidad.",
+        "bannerVideoBusinessDay": "En el siguiente paso puedes añadir el vídeo leído en voz alta. Está listo en 1 día laborable, a tiempo para el día de Navidad.",
+        "subABusinessDay": "La mayoría de los libros pedidos hoy aún llegan antes de Navidad. El vídeo está listo en 1 día laborable, así que puedes empezar a disfrutarlo enseguida.",
+        "subBBusinessDay": "Tu libro impreso puede llegar después de Navidad; el vídeo está listo en 1 día laborable.",
+        "subCBusinessDay": "Lo más probable es que tu libro impreso llegue después de Navidad; el vídeo está listo en 1 día laborable.",
+        "subDBusinessDay": "Tu libro impreso llegará después de Navidad; el vídeo está listo en 1 día laborable, a tiempo para el día de Navidad."
+      }
     }
   },
   "Dedication": {
