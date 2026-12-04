@@ -348,21 +348,21 @@
         "remaking": "We maken een nieuwe versie. Deze blijft hier staan tot de nieuwe klaar is.",
         "updateAtPrint": "Je bijgewerkte video is klaar zodra je boek naar de drukker gaat. We mailen je.",
         "remakingPrint": "We werken je video bij zodat hij past bij je gedrukte boek.",
-        "remakeFailedRetry": "De nieuwe versie maken is nu niet gelukt. Je video is niet veranderd, en je kunt het opnieuw proberen.",
-        "remakeFailedContact": "De nieuwe versie maken is niet gelukt. Je video is niet veranderd. Mail naar {{email}}, dan lossen we het op."
+        "remakeFailedRetry": "De nieuwe versie maken is niet gelukt. Je video is onveranderd, probeer het gerust opnieuw.",
+        "remakeFailedContact": "De nieuwe versie maken is niet gelukt. Je video is onveranderd. Mail naar {{email}}, dan lossen we het op."
       },
       "expired": {
         "line": "Deze video is op {{date}} verwijderd, samen met de afbeeldingen van het boek.",
         "lineNoDate": "Deze video is samen met de afbeeldingen van het boek verwijderd."
       },
       "sample": {
-        "line": "Hier is een voorbeeld van een voorleesvideo, zodat je ziet hoe het werkt.",
+        "line": "Bekijk een voorbeeld van een voorleesvideo en zie hoe het werkt.",
         "label": "Voorbeeldvideo",
         "sound": "Tik voor geluid",
         "restart": "↺ Opnieuw met geluid",
         "replay": "↺ Opnieuw",
         "mute": "Geluid uitzetten",
-        "endBusinessDay": "Dit was een voorbeeld van {{seconds}} seconden. De eigen video van {{name}}, waarin elke pagina van het boek wordt voorgelezen, is binnen 1 werkdag na je bestelling klaar."
+        "endBusinessDay": "Dit voorbeeld duurde {{seconds}} seconden. De eigen video van {{name}}, waarin elke pagina wordt voorgelezen, is binnen 1 werkdag na je bestelling klaar."
       },
       "offer": {
         "title": "Een voorleesvideo van het boek van {{name}}?",
@@ -381,7 +381,7 @@
         "asPrinted": "zoals gedrukt",
         "playOption": "{{spelling}} afspelen",
         "typeOwn": "Geen van deze? Typ de naam zoals hij klinkt",
-        "placeholder": "bijv. LIE-um",
+        "placeholder": "bijv. MAI-kul",
         "hint": "Schrijf de naam in stukjes, met de klemtoon in hoofdletters.",
         "hear": "Beluisteren",
         "yourSpelling": "jouw spelling",
@@ -389,11 +389,11 @@
         "loading": "We maken een paar varianten…",
         "keepWords_other": "Houd {{count}} woorden aan, één voor elk deel van de naam.",
         "keepWords_one": "Houd het bij één woord, net als de naam.",
-        "oneWordPerNameWord": "Gebruik één woord per woord van de naam en verbind de klanken met koppeltekens (bijv. On-rie, niet On rie).",
+        "oneWordPerNameWord": "Gebruik één woord per woord van de naam en verbind de klanken met koppeltekens (bijv. NO-a, niet NO a).",
         "badRespelling": "Gebruik alleen letters (spaties, - ' en . mogen).",
         "noSample": "We kunnen nu geen voorbeeld afspelen, maar we hebben deze spelling opgeslagen.",
         "sampleLimit": "Je hebt vandaag veel spellingen geprobeerd. Probeer het morgen opnieuw.",
-        "twoWordName": "Mail voorlopig naar {{email}} om de uitspraak van een naam van twee woorden te wijzigen.",
+        "twoWordName": "Mail voorlopig naar {{email}} om de uitspraak van een dubbele naam te wijzigen.",
         "limitReached": "Je hebt alle {{count}} naamwijzigingen gebruikt. De naam klinkt nu als ‘{{spelling}}’. Hulp nodig? {{contact}}",
         "contactUs": "Neem contact op"
       },
@@ -403,11 +403,11 @@
         "confirm": "We nemen de hele video opnieuw op. Dit kan maar één keer.",
         "yes": "Opnieuw maken",
         "cancel": "Annuleren",
-        "failedRetry": "Het opnieuw maken is nu niet gelukt. Je video staat er nog, en je kunt het nog één keer proberen."
+        "failedRetry": "Opnieuw maken is niet gelukt. Je video staat er nog, en je kunt het nog één keer proberen."
       },
       "remake": {
-        "pagesUpdating": "De pagina’s van je boek worden bijgewerkt. Probeer het over een paar minuten opnieuw.",
-        "unchanged": "Er is nog niets veranderd."
+        "pagesUpdating": "De pagina’s worden bijgewerkt. Probeer het over een paar minuten opnieuw.",
+        "unchanged": "Je hebt nog niets veranderd."
       },
       "supportLine": "Deze video kan niet meer worden gewijzigd. Mail naar {{email}}, dan helpen we je.",
       "tryAgain": "Er ging iets mis. Probeer het opnieuw.",
@@ -417,13 +417,14 @@
         "hint": "voor onder de kerstboom"
       },
       "christmas": {
-        "offerTitle": "Wil je een voorleesvideo van het boek van {{name}} voor Kerst?",
-        "subAOrderedBusinessDay": "De meeste boeken die op {{date}} zijn besteld, komen nog vóór Kerst aan. De video is binnen 1 werkdag klaar, zodat je er meteen van kunt genieten.",
-        "subBBusinessDay": "Je gedrukte boek komt mogelijk pas na Kerst aan; de video is binnen 1 werkdag klaar.",
-        "subCBusinessDay": "Je gedrukte boek komt hoogstwaarschijnlijk pas na Kerst aan; de video is binnen 1 werkdag klaar.",
-        "subDBusinessDay": "Je gedrukte boek komt pas na Kerst aan; de video is binnen 1 werkdag klaar, op tijd voor Kerst."
+        "offerTitle": "Wil je een voorleesvideo van het boek van {{name}} voor kerst?",
+        "subAOrderedBusinessDay": "De meeste boeken die op {{date}} zijn besteld, komen nog vóór kerst aan. De video is binnen 1 werkdag klaar, zodat je er meteen van kunt genieten.",
+        "subBBusinessDay": "Je gedrukte boek komt mogelijk pas na kerst aan; de video is binnen 1 werkdag klaar.",
+        "subCBusinessDay": "Je gedrukte boek komt hoogstwaarschijnlijk pas na kerst aan; de video is binnen 1 werkdag klaar.",
+        "subDBusinessDay": "Je gedrukte boek komt pas na kerst aan; de video is binnen 1 werkdag klaar, op tijd voor kerst."
       }
-    }
+    },
+    "orderPhotoQuestion": "Wil je een andere foto van {{name}} proberen?"
   },
   "ContactDetails": {
     "headings": {
@@ -615,20 +616,20 @@
       "title": "Een voorleesvideo van het boek van {{name}} toevoegen?",
       "sampleCaption": "Voorbeeld uit ons boek {{book}}, voorgelezen",
       "playLabel": "Voorbeeld van de voorleesvideo afspelen",
-      "point1": "Elke pagina uit het boek van {{name}}, voorgelezen met de eigen naam",
+      "point1": "Elke pagina uit het boek van {{name}}, voorgelezen met de naam {{name}}",
       "point2BusinessDay": "Binnen 1 werkdag na je bestelling klaar",
       "yes": "Ja, toevoegen – {{price}}",
       "no": "Nee bedankt, verder",
       "sampleCaptionOwnBook": "Voorbeeld van dit boek, voorgelezen",
       "sampleCaptionNoTitle": "Voorbeeld van een voorleesvideo",
       "autoplay": {
-        "line": "Hier is een voorbeeld van een voorleesvideo, zodat je ziet hoe het werkt.",
+        "line": "Bekijk een voorbeeld van een voorleesvideo en zie hoe het werkt.",
         "label": "Voorbeeldvideo",
         "sound": "Tik voor geluid",
         "restart": "↺ Opnieuw met geluid",
         "replay": "↺ Opnieuw",
         "mute": "Geluid uitzetten",
-        "endBusinessDay": "Dit was een voorbeeld van {{seconds}} seconden. De eigen video van {{name}}, waarin elke pagina van het boek wordt voorgelezen, is binnen 1 werkdag na je bestelling klaar."
+        "endBusinessDay": "Dit voorbeeld duurde {{seconds}} seconden. De eigen video van {{name}}, waarin elke pagina wordt voorgelezen, is binnen 1 werkdag na je bestelling klaar."
       },
       "teaser": {
         "caption": "Voorproefje van de voorleesvideo van {{name}}",
@@ -637,17 +638,17 @@
       "point3": "Na je bestelling kun je de uitspraak van de naam {{name}} aanpassen",
       "back": "Terug",
       "christmas": {
-        "title": "Een voorleesvideo van het boek van {{name}} toevoegen voor Kerst?",
-        "bannerLead": "🎄 Bestel je voor Kerst?",
-        "bannerA": "De meeste boeken die vandaag worden besteld, komen nog vóór Kerst aan.",
-        "bannerB": "Boeken die vandaag worden besteld, komen mogelijk pas na Kerst aan.",
-        "bannerC": "Boeken die vandaag worden besteld, komen hoogstwaarschijnlijk pas na Kerst aan.",
-        "bannerD": "Boeken die vandaag worden besteld, komen pas na Kerst aan.",
-        "bannerVideoBusinessDay": "In de volgende stap kun je de voorleesvideo erbij bestellen. Die is binnen 1 werkdag klaar, op tijd voor Kerst.",
-        "subABusinessDay": "De meeste boeken die vandaag worden besteld, komen nog vóór Kerst aan. De video is binnen 1 werkdag klaar, zodat je er meteen van kunt genieten.",
-        "subBBusinessDay": "Je gedrukte boek komt mogelijk pas na Kerst aan; de video is binnen 1 werkdag klaar.",
-        "subCBusinessDay": "Je gedrukte boek komt hoogstwaarschijnlijk pas na Kerst aan; de video is binnen 1 werkdag klaar.",
-        "subDBusinessDay": "Je gedrukte boek komt pas na Kerst aan; de video is binnen 1 werkdag klaar, op tijd voor Kerst."
+        "title": "Een voorleesvideo van het boek van {{name}} toevoegen voor kerst?",
+        "bannerLead": "🎄 Bestel je voor kerst?",
+        "bannerA": "De meeste boeken die vandaag worden besteld, komen nog vóór kerst aan.",
+        "bannerB": "Boeken die vandaag worden besteld, komen mogelijk pas na kerst aan.",
+        "bannerC": "Boeken die vandaag worden besteld, komen hoogstwaarschijnlijk pas na kerst aan.",
+        "bannerD": "Boeken die vandaag worden besteld, komen pas na kerst aan.",
+        "bannerVideoBusinessDay": "In de volgende stap kun je de voorleesvideo erbij bestellen. Die is binnen 1 werkdag klaar, op tijd voor kerst.",
+        "subABusinessDay": "De meeste boeken die vandaag worden besteld, komen nog vóór kerst aan. De video is binnen 1 werkdag klaar, zodat je er meteen van kunt genieten.",
+        "subBBusinessDay": "Je gedrukte boek komt mogelijk pas na kerst aan; de video is binnen 1 werkdag klaar.",
+        "subCBusinessDay": "Je gedrukte boek komt hoogstwaarschijnlijk pas na kerst aan; de video is binnen 1 werkdag klaar.",
+        "subDBusinessDay": "Je gedrukte boek komt pas na kerst aan; de video is binnen 1 werkdag klaar, op tijd voor kerst."
       }
     }
   },
