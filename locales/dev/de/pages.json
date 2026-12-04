@@ -334,11 +334,87 @@
     },
     "bookFilm": {
       "ready": {
-        "keepUntil": "Verfügbar bis zum {{date}}: Laden Sie es herunter, um es zu behalten."
+        "keepUntil": "Verfügbar bis zum {{date}}: Laden Sie es herunter, um es zu behalten.",
+        "title": "Das Vorlesevideo von {{name}}",
+        "download": "Herunterladen",
+        "share": "Teilen",
+        "preparing": "Wird vorbereitet …",
+        "shareAgain": "Zum Teilen erneut tippen",
+        "shareOffline": "Das Video konnte gerade nicht geladen werden. Prüfen Sie Ihre Internetverbindung und tippen Sie dann erneut auf „Teilen“.",
+        "nameQuestion": "Der Name {{name}} klingt nicht ganz richtig? {{action}}",
+        "nameAction": "Aussprache korrigieren",
+        "picturesHow": "Möchten Sie ein Bild ändern? Wischen Sie auf jeder Seite unten zu der Option, die Ihnen gefällt, und tippen Sie dann auf {{approve}}. Ihr gedrucktes Buch und dieses Video übernehmen beide Ihre Auswahl.",
+        "picturesHowChange": "Möchten Sie ein Bild ändern? Tippen Sie auf einer beliebigen Seite unten auf {{change}}, um weitere Optionen zu sehen, und tippen Sie dann auf {{approve}}. Ihr gedrucktes Buch und dieses Video übernehmen beide Ihre Auswahl.",
+        "remaking": "Wir erstellen eine neue Version. Das aktuelle Video bleibt hier, bis sie fertig ist.",
+        "updateAtPrint": "Ihr aktualisiertes Video ist fertig, wenn Ihr Buch in den Druck geht. Wir schicken Ihnen eine E-Mail.",
+        "remakingPrint": "Wir passen Ihr Video an Ihr gedrucktes Buch an.",
+        "remakeFailedRetry": "Die neue Version konnte gerade nicht erstellt werden. Ihr Video ist unverändert, und Sie können es erneut versuchen.",
+        "remakeFailedContact": "Die neue Version konnte nicht erstellt werden. Ihr Video ist unverändert. Schreiben Sie uns an {{email}}, wir kümmern uns darum."
       },
       "expired": {
         "line": "Dieses Video wurde am {{date}} zusammen mit den Bildern des Buches gelöscht.",
         "lineNoDate": "Dieses Video wurde zusammen mit den Bildern des Buches gelöscht."
+      },
+      "sample": {
+        "line": "Hier ein Beispiel-Vorlesevideo, damit Sie sehen, wie es funktioniert.",
+        "label": "Beispielvideo",
+        "sound": "Für Ton tippen",
+        "restart": "↺ Mit Ton neu starten",
+        "replay": "↺ Neu starten",
+        "mute": "Ton ausschalten",
+        "endBusinessDay": "Das war ein Beispiel von {{seconds}} Sekunden. Das eigene Video von {{name}}, in dem jede Seite des Buches vorgelesen wird, ist innerhalb von 1 Werktag nach Ihrer Bestellung fertig."
+      },
+      "offer": {
+        "title": "Möchten Sie ein Vorlesevideo zum Buch von {{name}}?",
+        "button": "Video kaufen – {{price}}"
+      },
+      "onItsWay": {
+        "title": "Wir erstellen das Vorlesevideo von {{name}}",
+        "lineBusinessDay": "Sie sehen es hier innerhalb von 1 Werktag nach Ihrer Bestellung. Wir schicken Ihnen auch eine E-Mail, sobald es fertig ist.",
+        "delayedTitle": "Das Vorlesevideo von {{name}} dauert etwas länger als üblich",
+        "delayedLine": "Wir geben uns besonders viel Mühe damit. Wir schicken Ihnen eine E-Mail, sobald es fertig ist."
+      },
+      "playVideoLabel": "Video abspielen",
+      "nameFix": {
+        "pickTitle": "Wie sollen wir den Namen {{name}} aussprechen?",
+        "pickHint": "Tippen Sie auf ▶, um jede Variante anzuhören, und wählen Sie die passende aus.",
+        "asPrinted": "wie gedruckt",
+        "playOption": "{{spelling}} abspielen",
+        "typeOwn": "Nichts dabei? Schreiben Sie ihn so, wie er klingt",
+        "placeholder": "z. B. LIE-am",
+        "hint": "Schreiben Sie ihn in Silben, die betonte Silbe in Großbuchstaben.",
+        "hear": "Anhören",
+        "yourSpelling": "Ihre Schreibweise",
+        "useThis": "Verwenden und Video aktualisieren",
+        "loading": "Varianten werden erstellt …",
+        "keepWords_other": "Bitte schreiben Sie {{count}} Wörter, eines für jeden Teil des Namens.",
+        "keepWords_one": "Bitte schreiben Sie nur ein Wort, wie beim Namen.",
+        "oneWordPerNameWord": "Bitte schreiben Sie für jedes Wort des Namens ein Wort und verbinden Sie die Silben mit Bindestrichen (z. B. On-ri, nicht On ri).",
+        "badRespelling": "Bitte nur Buchstaben verwenden (Leerzeichen, - ' und . sind erlaubt).",
+        "noSample": "Wir können gerade kein Hörbeispiel abspielen, haben diese Schreibweise aber gespeichert.",
+        "sampleLimit": "Sie haben heute schon viele Schreibweisen ausprobiert. Bitte versuchen Sie es morgen erneut.",
+        "twoWordName": "Bitte kontaktieren Sie uns vorerst unter {{email}}, um die Aussprache eines Namens aus zwei Wörtern zu ändern.",
+        "limitReached": "Sie haben alle {{count}} Namensänderungen genutzt. Im Video klingt der Name wie „{{spelling}}“. Brauchen Sie Hilfe? {{contact}}",
+        "contactUs": "Kontaktieren Sie uns"
+      },
+      "soundFix": {
+        "link": "Klingt etwas nicht richtig? {{action}}",
+        "action": "Neu erstellen",
+        "confirm": "Wir nehmen das ganze Video noch einmal neu auf. Das geht nur einmal.",
+        "yes": "Neu erstellen",
+        "cancel": "Abbrechen",
+        "failedRetry": "Das hat gerade nicht geklappt. Ihr Video ist weiterhin hier, und Sie können es noch einmal versuchen."
+      },
+      "remake": {
+        "pagesUpdating": "Die Seiten Ihres Buches werden gerade aktualisiert. Versuchen Sie es in ein paar Minuten noch einmal.",
+        "unchanged": "Es hat sich noch nichts geändert."
+      },
+      "supportLine": "Dieses Video kann nicht mehr geändert werden. Schreiben Sie an {{email}}, wir helfen Ihnen.",
+      "tryAgain": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
+      "print": {
+        "title": "Das Buch von {{name}} ist unterwegs",
+        "button": "„Unterwegs“-Seite für {{name}} drucken",
+        "hint": "für unter den Weihnachtsbaum"
       }
     }
   },
@@ -527,6 +603,32 @@
     "freeShipping": {
       "title": "Berechtigung für kostenlosen Versand",
       "text": "Wenn Sie nach dieser Bestellung innerhalb von 24 Stunden ein weiteres Buch bestellen, ist der Versand automatisch kostenlos."
+    },
+    "bookFilm": {
+      "title": "Ein Vorlesevideo zum Buch von {{name}} hinzufügen?",
+      "sampleCaption": "Beispiel aus unserem Buch {{book}}, vorgelesen",
+      "playLabel": "Beispiel-Vorlesevideo abspielen",
+      "point1": "Jede Seite aus dem Buch von {{name}}, vorgelesen mit dem eigenen Namen",
+      "point2BusinessDay": "Fertig innerhalb von 1 Werktag nach Ihrer Bestellung",
+      "yes": "Ja, hinzufügen – {{price}}",
+      "no": "Nein danke, weiter",
+      "sampleCaptionOwnBook": "Beispiel aus diesem Buch, vorgelesen",
+      "sampleCaptionNoTitle": "Beispiel für ein Vorlesevideo",
+      "autoplay": {
+        "line": "Hier ein Beispiel-Vorlesevideo, damit Sie sehen, wie es funktioniert.",
+        "label": "Beispielvideo",
+        "sound": "Für Ton tippen",
+        "restart": "↺ Mit Ton neu starten",
+        "replay": "↺ Neu starten",
+        "mute": "Ton ausschalten",
+        "endBusinessDay": "Das war ein Beispiel von {{seconds}} Sekunden. Das eigene Video von {{name}}, in dem jede Seite des Buches vorgelesen wird, ist innerhalb von 1 Werktag nach Ihrer Bestellung fertig."
+      },
+      "teaser": {
+        "caption": "Ausschnitt aus dem Vorlesevideo von {{name}}",
+        "playLabel": "Vorlesevideo von {{name}} abspielen"
+      },
+      "point3": "Die Aussprache von {{name}} können Sie nach der Bestellung ändern",
+      "back": "Zurück"
     }
   },
   "Dedication": {

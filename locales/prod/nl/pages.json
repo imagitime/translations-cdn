@@ -334,11 +334,87 @@
     },
     "bookFilm": {
       "ready": {
-        "keepUntil": "Beschikbaar tot en met {{date}}: download hem om hem te bewaren."
+        "keepUntil": "Beschikbaar tot en met {{date}}: download hem om hem te bewaren.",
+        "title": "De voorleesvideo van {{name}}",
+        "download": "Downloaden",
+        "share": "Delen",
+        "preparing": "Even geduld…",
+        "shareAgain": "Tik nogmaals om te delen",
+        "shareOffline": "De video ophalen is nu niet gelukt. Controleer je internetverbinding en tik dan opnieuw op Delen.",
+        "nameQuestion": "Klinkt de naam {{name}} niet helemaal goed? {{action}}",
+        "nameAction": "Pas de uitspraak aan",
+        "picturesHow": "Wil je een afbeelding wijzigen? Swipe op elke pagina hieronder naar de optie die je het mooist vindt en tik dan op {{approve}}. Je keuzes gelden voor je gedrukte boek én deze video.",
+        "picturesHowChange": "Wil je een afbeelding wijzigen? Tik bij een pagina hieronder op {{change}} om andere opties te zien en tik dan op {{approve}}. Je keuzes gelden voor je gedrukte boek én deze video.",
+        "remaking": "We maken een nieuwe versie. Deze blijft hier staan tot de nieuwe klaar is.",
+        "updateAtPrint": "Je bijgewerkte video is klaar zodra je boek naar de drukker gaat. We mailen je.",
+        "remakingPrint": "We werken je video bij zodat hij past bij je gedrukte boek.",
+        "remakeFailedRetry": "De nieuwe versie maken is nu niet gelukt. Je video is niet veranderd, en je kunt het opnieuw proberen.",
+        "remakeFailedContact": "De nieuwe versie maken is niet gelukt. Je video is niet veranderd. Mail naar {{email}}, dan lossen we het op."
       },
       "expired": {
         "line": "Deze video is op {{date}} verwijderd, samen met de afbeeldingen van het boek.",
         "lineNoDate": "Deze video is samen met de afbeeldingen van het boek verwijderd."
+      },
+      "sample": {
+        "line": "Hier is een voorbeeld van een voorleesvideo, zodat je ziet hoe het werkt.",
+        "label": "Voorbeeldvideo",
+        "sound": "Tik voor geluid",
+        "restart": "↺ Opnieuw met geluid",
+        "replay": "↺ Opnieuw",
+        "mute": "Geluid uitzetten",
+        "endBusinessDay": "Dit was een voorbeeld van {{seconds}} seconden. De eigen video van {{name}}, waarin elke pagina van het boek wordt voorgelezen, is binnen 1 werkdag na je bestelling klaar."
+      },
+      "offer": {
+        "title": "Een voorleesvideo van het boek van {{name}}?",
+        "button": "Video kopen – {{price}}"
+      },
+      "onItsWay": {
+        "title": "We maken de voorleesvideo van {{name}}",
+        "lineBusinessDay": "Je ziet hem hier binnen 1 werkdag na je bestelling. We mailen je ook zodra hij klaar is.",
+        "delayedTitle": "De voorleesvideo van {{name}} laat iets langer op zich wachten",
+        "delayedLine": "We geven hem wat extra aandacht. We mailen je zodra hij klaar is."
+      },
+      "playVideoLabel": "Video afspelen",
+      "nameFix": {
+        "pickTitle": "Hoe moeten we de naam {{name}} uitspreken?",
+        "pickHint": "Tik op ▶ om ze te horen en kies de uitspraak die goed klinkt.",
+        "asPrinted": "zoals gedrukt",
+        "playOption": "{{spelling}} afspelen",
+        "typeOwn": "Geen van deze? Typ de naam zoals hij klinkt",
+        "placeholder": "bijv. LIE-um",
+        "hint": "Schrijf de naam in stukjes, met de klemtoon in hoofdletters.",
+        "hear": "Beluisteren",
+        "yourSpelling": "jouw spelling",
+        "useThis": "Gebruiken en video bijwerken",
+        "loading": "We maken een paar varianten…",
+        "keepWords_other": "Houd {{count}} woorden aan, één voor elk deel van de naam.",
+        "keepWords_one": "Houd het bij één woord, net als de naam.",
+        "oneWordPerNameWord": "Gebruik één woord per woord van de naam en verbind de klanken met koppeltekens (bijv. On-rie, niet On rie).",
+        "badRespelling": "Gebruik alleen letters (spaties, - ' en . mogen).",
+        "noSample": "We kunnen nu geen voorbeeld afspelen, maar we hebben deze spelling opgeslagen.",
+        "sampleLimit": "Je hebt vandaag veel spellingen geprobeerd. Probeer het morgen opnieuw.",
+        "twoWordName": "Mail voorlopig naar {{email}} om de uitspraak van een naam van twee woorden te wijzigen.",
+        "limitReached": "Je hebt alle {{count}} naamwijzigingen gebruikt. De naam klinkt nu als ‘{{spelling}}’. Hulp nodig? {{contact}}",
+        "contactUs": "Neem contact op"
+      },
+      "soundFix": {
+        "link": "Klinkt er iets niet goed? {{action}}",
+        "action": "Opnieuw maken",
+        "confirm": "We nemen de hele video opnieuw op. Dit kan maar één keer.",
+        "yes": "Opnieuw maken",
+        "cancel": "Annuleren",
+        "failedRetry": "Het opnieuw maken is nu niet gelukt. Je video staat er nog, en je kunt het nog één keer proberen."
+      },
+      "remake": {
+        "pagesUpdating": "De pagina’s van je boek worden bijgewerkt. Probeer het over een paar minuten opnieuw.",
+        "unchanged": "Er is nog niets veranderd."
+      },
+      "supportLine": "Deze video kan niet meer worden gewijzigd. Mail naar {{email}}, dan helpen we je.",
+      "tryAgain": "Er ging iets mis. Probeer het opnieuw.",
+      "print": {
+        "title": "Het boek van {{name}} is onderweg",
+        "button": "Print de ‘onderweg’-pagina van {{name}}",
+        "hint": "voor onder de kerstboom"
       }
     }
   },
@@ -527,6 +603,32 @@
     "freeShipping": {
       "title": "Gratis verzending beschikbaar",
       "text": "Als je na deze bestelling binnen 24 uur nog een boek bestelt, is de verzending automatisch gratis."
+    },
+    "bookFilm": {
+      "title": "Een voorleesvideo van het boek van {{name}} toevoegen?",
+      "sampleCaption": "Voorbeeld uit ons boek {{book}}, voorgelezen",
+      "playLabel": "Voorbeeld van de voorleesvideo afspelen",
+      "point1": "Elke pagina uit het boek van {{name}}, voorgelezen met de eigen naam",
+      "point2BusinessDay": "Binnen 1 werkdag na je bestelling klaar",
+      "yes": "Ja, toevoegen – {{price}}",
+      "no": "Nee bedankt, verder",
+      "sampleCaptionOwnBook": "Voorbeeld van dit boek, voorgelezen",
+      "sampleCaptionNoTitle": "Voorbeeld van een voorleesvideo",
+      "autoplay": {
+        "line": "Hier is een voorbeeld van een voorleesvideo, zodat je ziet hoe het werkt.",
+        "label": "Voorbeeldvideo",
+        "sound": "Tik voor geluid",
+        "restart": "↺ Opnieuw met geluid",
+        "replay": "↺ Opnieuw",
+        "mute": "Geluid uitzetten",
+        "endBusinessDay": "Dit was een voorbeeld van {{seconds}} seconden. De eigen video van {{name}}, waarin elke pagina van het boek wordt voorgelezen, is binnen 1 werkdag na je bestelling klaar."
+      },
+      "teaser": {
+        "caption": "Voorproefje van de voorleesvideo van {{name}}",
+        "playLabel": "Voorleesvideo van {{name}} afspelen"
+      },
+      "point3": "Na je bestelling kun je de uitspraak van de naam {{name}} aanpassen",
+      "back": "Terug"
     }
   },
   "Dedication": {
