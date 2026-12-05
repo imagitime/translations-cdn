@@ -416,6 +416,13 @@
         "button": "Imprimir la página «en camino» de {{name}}",
         "hint": "para poner bajo el árbol"
       },
+      "reyes": {
+        "offerTitle": "¿Quieres un videocuento del libro de {{name}} para el día de Reyes?",
+        "subAOrdered": "La mayoría de los pedidos hechos el {{date}} llegarán antes de Reyes. El vídeo está listo en 1 día laborable, así que puedes empezar a disfrutarlo enseguida.",
+        "subB": "Tu libro impreso puede llegar después de Reyes; el vídeo está listo en 1 día laborable.",
+        "subC": "Lo más probable es que tu libro impreso llegue después de Reyes; el vídeo está listo en 1 día laborable.",
+        "subD": "Tu libro impreso llegará después de Reyes; el vídeo está listo en 1 día laborable, a tiempo para el día de Reyes."
+      },
       "christmas": {
         "offerTitle": "¿Quieres un videocuento del libro de {{name}} para el día de Navidad?",
         "subAOrderedBusinessDay": "La mayoría de los libros pedidos el {{date}} aún llegan antes de Navidad. El vídeo está listo en 1 día laborable, así que puedes empezar a disfrutarlo enseguida.",
@@ -637,6 +644,19 @@
       },
       "point3": "Podrás cambiar cómo se pronuncia el nombre de {{name}} tras formalizar el pedido",
       "back": "Volver",
+      "reyes": {
+        "bannerLead": "👑 ¿Lo pides para Reyes?",
+        "bannerA": "La mayoría de los pedidos hechos hoy llegarán antes de Reyes.",
+        "bannerB": "Si lo pides hoy, es posible que tu libro llegue después de Reyes.",
+        "bannerC": "Si lo pides hoy, lo más probable es que tu libro llegue después de Reyes.",
+        "bannerD": "Si lo pides hoy, tu libro llegará después de Reyes.",
+        "bannerVideo": "En el siguiente paso puedes añadir el videocuento. Está listo en 1 día laborable, a tiempo para el día de Reyes.",
+        "title": "¿Quieres añadir un videocuento al libro de {{name}} para el día de Reyes?",
+        "subA": "La mayoría de los pedidos hechos hoy llegarán antes de Reyes. El vídeo está listo en 1 día laborable, así que puedes empezar a disfrutarlo enseguida.",
+        "subB": "Tu libro impreso puede llegar después de Reyes; el vídeo está listo en 1 día laborable.",
+        "subC": "Lo más probable es que tu libro impreso llegue después de Reyes; el vídeo está listo en 1 día laborable.",
+        "subD": "Tu libro impreso llegará después de Reyes; el vídeo está listo en 1 día laborable, a tiempo para el día de Reyes."
+      },
       "christmas": {
         "title": "¿Quieres añadir un videocuento al libro de {{name}} para el día de Navidad?",
         "bannerLead": "🎄 ¿Lo pides para Navidad?",
