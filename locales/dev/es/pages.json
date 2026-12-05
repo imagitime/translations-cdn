@@ -395,6 +395,13 @@
       "sampleCaptionOwnBook": "Example of this book, read aloud",
       "supportLine": "This video can't be changed any more. Write to {{email}} and we'll help.",
       "tryAgain": "Something went wrong. Please try again.",
+      "reyes": {
+        "offerTitle": "Get a read-aloud video of {{name}}'s book for Three Kings' Day?",
+        "subAOrdered": "Most books ordered on {{date}} still arrive by Three Kings' Day. The video is ready within 1 business day, so you can start enjoying it right away.",
+        "subB": "Your printed book may arrive after Three Kings' Day; the video is ready within 1 business day.",
+        "subC": "Your printed book will most likely arrive after Three Kings' Day; the video is ready within 1 business day.",
+        "subD": "Your printed book arrives after Three Kings' Day; the video is ready within 1 business day, in time for Three Kings' Day."
+      },
       "christmas": {
         "subAOrderedWorkingDay": "Most books ordered on {{date}} still arrive by Christmas. The video is ready within 1 working day, so you can start enjoying it right away.",
         "subAOrderedBusinessDay": "Most books ordered on {{date}} still arrive by Christmas. The video is ready within 1 business day, so you can start enjoying it right away.",
@@ -623,6 +630,19 @@
       "sampleCaptionOwnBook": "Example of this book, read aloud",
       "title": "Add a read-aloud video of {{name}}'s book?",
       "yes": "Yes, add it – {{price}}",
+      "reyes": {
+        "bannerLead": "👑 Ordering for Three Kings' Day?",
+        "bannerA": "Most books ordered today still arrive by Three Kings' Day.",
+        "bannerB": "Books ordered today may arrive after Three Kings' Day.",
+        "bannerC": "Books ordered today will most likely arrive after Three Kings' Day.",
+        "bannerD": "Books ordered today arrive after Three Kings' Day.",
+        "bannerVideo": "On the next step you can add its read-aloud video. It's ready within 1 business day, in time for Three Kings' Day.",
+        "title": "Add a read-aloud video of {{name}}'s book for Three Kings' Day?",
+        "subA": "Most books ordered today still arrive by Three Kings' Day. The video is ready within 1 business day, so you can start enjoying it right away.",
+        "subB": "Your printed book may arrive after Three Kings' Day; the video is ready within 1 business day.",
+        "subC": "Your printed book will most likely arrive after Three Kings' Day; the video is ready within 1 business day.",
+        "subD": "Your printed book arrives after Three Kings' Day; the video is ready within 1 business day, in time for Three Kings' Day."
+      },
       "christmas": {
         "subAWorkingDay": "Most books ordered today still arrive by Christmas. The video is ready within 1 working day, so you can start enjoying it right away.",
         "subABusinessDay": "Most books ordered today still arrive by Christmas. The video is ready within 1 business day, so you can start enjoying it right away.",
