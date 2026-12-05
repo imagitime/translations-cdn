@@ -423,7 +423,8 @@
         "subCBusinessDay": "Ihr gedrucktes Buch kommt sehr wahrscheinlich erst nach Weihnachten an; das Video ist innerhalb eines Werktags fertig.",
         "subDBusinessDay": "Ihr gedrucktes Buch kommt erst nach Weihnachten an; das Video ist innerhalb eines Werktags fertig – rechtzeitig zu Weihnachten."
       }
-    }
+    },
+    "orderPhotoQuestion": "Möchten Sie ein anderes Foto von {{name}} ausprobieren?"
   },
   "ContactDetails": {
     "headings": {
