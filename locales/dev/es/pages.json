@@ -627,6 +627,8 @@
       "point2BusinessDay": "Listo en 1 día laborable una vez hecho el pedido",
       "yes": "Sí, añadirlo – {{price}}",
       "no": "No, gracias, continuar",
+      "sheetSubheading": "Añade alguno u omite este paso",
+      "continueFree": "Continuar",
       "sampleCaptionOwnBook": "Videocuento de ejemplo de este libro",
       "sampleCaptionNoTitle": "Ejemplo de videocuento",
       "autoplay": {

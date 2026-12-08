@@ -620,6 +620,8 @@
       "point2BusinessDay": "Binnen 1 werkdag na je bestelling klaar",
       "yes": "Ja, toevoegen – {{price}}",
       "no": "Nee bedankt, verder",
+      "sheetSubheading": "Voeg gerust toe of sla over",
+      "continueFree": "Doorgaan",
       "sampleCaptionOwnBook": "Voorbeeld van dit boek, voorgelezen",
       "sampleCaptionNoTitle": "Voorbeeld van een voorleesvideo",
       "autoplay": {
