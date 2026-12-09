@@ -620,6 +620,8 @@
       "point2BusinessDay": "Innerhalb eines Werktags nach Ihrer Bestellung fertig.",
       "yes": "Ja, hinzufügen – {{price}}",
       "no": "Nein, danke. Weiter.",
+      "sheetSubheading": "Beliebige hinzufügen oder überspringen",
+      "continueFree": "Weiter",
       "sampleCaptionOwnBook": "Vorlesebeispiel aus diesem Buch",
       "sampleCaptionNoTitle": "Beispiel für ein Vorlesevideo",
       "autoplay": {

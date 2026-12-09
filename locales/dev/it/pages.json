@@ -619,6 +619,8 @@
       "point2BusinessDay": "Pronto entro 1 giorno lavorativo dall’ordine",
       "yes": "Sì, aggiungilo – {{price}}",
       "no": "No grazie, continua",
+      "sheetSubheading": "Aggiungine pure, oppure salta questo passaggio",
+      "continueFree": "Continua",
       "sampleCaptionOwnBook": "Esempio di questo libro, letto ad alta voce",
       "sampleCaptionNoTitle": "Esempio di video del libro letto ad alta voce",
       "autoplay": {
