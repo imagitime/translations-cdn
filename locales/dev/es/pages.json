@@ -806,9 +806,16 @@
         "Podría mejorar",
         "Bien",
         "Muy bien",
-        "¡Le encantó!"
+        "¡Me encantó!"
       ],
       "needRating": "Toca primero una estrella."
+    },
+    "confirmLow": {
+      "confirmLowTitle": "¿Hubo algún problema con tu libro?",
+      "confirmLowWhy": "Es fácil tocar la estrella equivocada, por eso te lo preguntamos.",
+      "confirmLowYes": "Sí, tuve una mala experiencia",
+      "confirmLowNo": "No, quería otra puntuación",
+      "confirmLowPickAgain": "No pasa nada. Toca la estrella que corresponda: 5 estrellas significa que te encantó."
     },
     "photo": {
       "skipShort": "Omitir",

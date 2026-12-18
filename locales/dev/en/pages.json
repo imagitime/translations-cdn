@@ -747,6 +747,13 @@
       ],
       "needRating": "Please tap a star first."
     },
+    "confirmLow": {
+      "confirmLowTitle": "Was something not right with your book?",
+      "confirmLowWhy": "Stars are easy to tap by mistake, so we’re checking.",
+      "confirmLowYes": "Yes, I had a poor experience",
+      "confirmLowNo": "No, I meant a different rating",
+      "confirmLowPickAgain": "No problem. Tap the star that fits: 5 stars means you loved it."
+    },
     "photo": {
       "skipShort": "Skip",
       "notNow": "Not now",

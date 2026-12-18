@@ -790,6 +790,13 @@
       ],
       "needRating": "Tik eerst op een ster."
     },
+    "confirmLow": {
+      "confirmLowTitle": "Was er iets mis met je boek?",
+      "confirmLowWhy": "Je tikt makkelijk per ongeluk de verkeerde ster aan, daarom checken we het even.",
+      "confirmLowYes": "Ja, ik had een slechte ervaring",
+      "confirmLowNo": "Nee, ik bedoelde een andere score",
+      "confirmLowPickAgain": "Geen probleem. Tik op de ster die past: 5 sterren betekent dat je het geweldig vond."
+    },
     "photo": {
       "skipShort": "Overslaan",
       "notNow": "Niet nu",

@@ -789,6 +789,13 @@
       ],
       "needRating": "Sélectionnez d'abord une étoile."
     },
+    "confirmLow": {
+      "confirmLowTitle": "Quelque chose n’allait pas avec votre livre ?",
+      "confirmLowWhy": "Il est facile de toucher la mauvaise étoile, alors nous vérifions.",
+      "confirmLowYes": "Oui, j’ai eu une mauvaise expérience",
+      "confirmLowNo": "Non, je voulais une autre note",
+      "confirmLowPickAgain": "Pas de souci. Touchez l’étoile qui convient : 5 étoiles, c’est que vous avez adoré."
+    },
     "photo": {
       "skipShort": "Passer",
       "notNow": "Plus tard",

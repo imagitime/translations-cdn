@@ -790,6 +790,13 @@
       ],
       "needRating": "Bitte zuerst einen Stern anklicken."
     },
+    "confirmLow": {
+      "confirmLowTitle": "War mit deinem Buch etwas nicht in Ordnung?",
+      "confirmLowWhy": "Man tippt leicht den falschen Stern an, deshalb fragen wir nach.",
+      "confirmLowYes": "Ja, ich hatte eine schlechte Erfahrung",
+      "confirmLowNo": "Nein, ich wollte anders bewerten",
+      "confirmLowPickAgain": "Kein Problem. Tippe auf den passenden Stern: 5 Sterne heißt, du bist begeistert."
+    },
     "photo": {
       "skipShort": "Überspringen",
       "notNow": "Später",

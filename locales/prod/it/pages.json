@@ -785,9 +785,16 @@
         "Può migliorare",
         "Discreto",
         "Bene",
-        "Adorato!"
+        "Fantastico!"
       ],
       "needRating": "Tocca prima una stella."
+    },
+    "confirmLow": {
+      "confirmLowTitle": "C’era qualcosa che non andava nel tuo libro?",
+      "confirmLowWhy": "È facile toccare la stella sbagliata, per questo te lo chiediamo.",
+      "confirmLowYes": "Sì, ho avuto una brutta esperienza",
+      "confirmLowNo": "No, volevo dare un altro voto",
+      "confirmLowPickAgain": "Nessun problema. Tocca la stella giusta: 5 stelle vuol dire che ti è piaciuto tantissimo."
     },
     "photo": {
       "skipShort": "Salta",
